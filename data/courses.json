@@ -1,0 +1,119 @@
+[
+  {
+    "course_id": "course001",
+    "course_name": "高等数学A",
+    "subject": "math",
+    "teacher_id": "teacher1",
+    "class_ids": [
+      "class_ms2301"
+    ],
+    "chapters": [
+      {
+        "chapter_id": "ch001",
+        "chapter_name": "第一章 函数与极限",
+        "sections": [
+          {
+            "section_id": "sec001",
+            "section_name": "1.1 函数概念"
+          },
+          {
+            "section_id": "sec002",
+            "section_name": "1.2 极限概念"
+          }
+        ]
+      },
+      {
+        "chapter_id": "ch002",
+        "chapter_name": "第二章 导数与微分",
+        "sections": [
+          {
+            "section_id": "sec003",
+            "section_name": "2.1 导数概念"
+          },
+          {
+            "section_id": "sec004",
+            "section_name": "2.2 求导法则"
+          }
+        ]
+      },
+      {
+        "chapter_id": "ch003",
+        "chapter_name": "第三章 不定积分",
+        "sections": [
+          {
+            "section_id": "sec005",
+            "section_name": "3.1 不定积分概念"
+          },
+          {
+            "section_id": "sec006",
+            "section_name": "3.2 积分方法"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": "course002",
+    "course_name": "大学物理B",
+    "subject": "physics",
+    "teacher_id": "teacher1",
+    "class_ids": [
+      "class_ms2301"
+    ],
+    "chapters": [
+      {
+        "chapter_id": "ch001",
+        "chapter_name": "第一章 力学",
+        "sections": [
+          {
+            "section_id": "sec001",
+            "section_name": "1.1 牛顿定律"
+          },
+          {
+            "section_id": "sec002",
+            "section_name": "1.2 功和能"
+          }
+        ]
+      },
+      {
+        "chapter_id": "ch002",
+        "chapter_name": "第二章 电磁学",
+        "sections": [
+          {
+            "section_id": "sec003",
+            "section_name": "2.1 静电场"
+          },
+          {
+            "section_id": "sec004",
+            "section_name": "2.2 电磁感应"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": "course003",
+    "course_name": "大学英语III",
+    "subject": "english",
+    "teacher_id": "teacher2",
+    "class_ids": [
+      "class_ms2302"
+    ],
+    "chapters": [
+      {
+        "chapter_id": "ch001",
+        "chapter_name": "Unit 5 Grammar Focus",
+        "sections": [
+          {
+            "section_id": "sec001",
+            "section_name": "5.1 Relative Clauses"
+          },
+          {
+            "section_id": "sec002",
+            "section_name": "5.2 Noun Clauses"
+          }
+        ]
+      }
+    ]
+  }
+]

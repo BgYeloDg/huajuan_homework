@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>花卷智批 - 我的收藏</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-50: #e8eaf6;
+            --primary-100: #c5cae9;
+            --primary-200: #9fa8da;
+            --primary-300: #7986cb;
+            --primary-400: #5c6bc0;
+            --primary-500: #3f51b5;
+            --primary-600: #3949ab;
+            --primary-700: #303f9f;
+            --primary-800: #283593;
+            --primary-900: #1a237e;
+            --accent-50: #e8f5e9;
+            --accent-100: #c8e6c9;
+            --accent-200: #a5d6a7;
+            --accent-300: #81c784;
+            --accent-400: #66bb6a;
+            --accent-500: #4caf50;
+            --accent-600: #43a047;
+            --accent-700: #388e3c;
+            --accent-800: #2e7d32;
+            --accent-900: #1b5e20;
+            --gray-50: #fafafa;
+            --gray-100: #f5f5f5;
+            --gray-200: #eeeeee;
+            --gray-300: #e0e0e0;
+            --gray-400: #bdbdbd;
+            --gray-500: #9e9e9e;
+            --gray-600: #757575;
+            --gray-700: #616161;
+            --gray-800: #424242;
+            --gray-900: #212121;
+            --success: #4caf50;
+            --warning: #ff9800;
+            --danger: #f44336;
+            --info: #2196f3;
+            --sidebar-width: 240px;
+            --topbar-height: 60px;
+            --content-padding: 24px;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+            --transition-fast: 0.15s ease;
+            --transition-normal: 0.3s ease;
+            --bg-sidebar: linear-gradient(180deg, #1b5e20 0%, #2e7d32 50%, #388e3c 100%);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 14px; }
+        body { 
+            font-family: 'Noto Sans SC', sans-serif; 
+            background: linear-gradient(135deg, #4caf50 0%, #2e7d32 50%, #1b5e20 100%); 
+            background-attachment: fixed;
+            color: var(--gray-800);
+            line-height: 1.6;
+            overflow: hidden;
+            height: 100vh;
+        }
+        .app-layout { display: flex; height: 100vh; overflow: hidden; }
+        .sidebar { 
+            width: var(--sidebar-width); 
+            min-width: var(--sidebar-width); 
+            background: var(--bg-sidebar); 
+            display: flex; 
+            flex-direction: column; 
+            z-index: 100; 
+        }
+        .sidebar::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent-400), var(--accent-600), var(--primary-400)); }
+        .sidebar-header { padding: 20px 20px 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .sidebar-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+        .sidebar-logo .logo-icon { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #fff, #e8f5e9); display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--accent-600); }
+        .sidebar-logo .logo-text { color: #fff; font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+        .sidebar-logo .logo-sub { color: rgba(255,255,255,0.6); font-size: 10px; font-weight: 300; display: block; margin-top: 2px; }
+        .sidebar-nav { flex: 1; padding: 12px 10px; overflow-y: auto; }
+        .nav-section-title { padding: 8px 14px 4px; font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.35); text-transform: uppercase; letter-spacing: 1px; }
+        .nav-item { 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+            padding: 10px 14px; 
+            border-radius: var(--radius-sm); 
+            color: rgba(255,255,255,0.75); 
+            font-size: 13px; 
+            font-weight: 400; 
+            transition: all 0.15s ease; 
+            margin-bottom: 2px; 
+            position: relative; 
+            cursor: pointer; 
+        }
+        .nav-item::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: transparent; border-radius: 0 3px 3px 0; }
+        .nav-item:hover { background: rgba(255,255,255,0.08); color: #fff; }
+        .nav-item.active { background: rgba(255,255,255,0.12); color: #fff; font-weight: 500; }
+        .nav-item.active::before { background: var(--accent-400); }
+        .nav-item .nav-icon { width: 20px; text-align: center; font-size: 16px; }
+        .sidebar-footer { padding: 14px 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .user-info { display: flex; align-items: center; gap: 10px; }
+        .user-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-300), var(--primary-400)); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 600; font-size: 14px; }
+        .user-details { flex: 1; }
+        .user-name { color: #fff; font-size: 13px; font-weight: 500; }
+        .user-role { color: rgba(255,255,255,0.5); font-size: 11px; }
+        .main-area { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+        .topbar { height: var(--topbar-height); background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(0, 0, 0, 0.06); display: flex; align-items: center; padding: 0 var(--content-padding); gap: 16px; }
+        .topbar::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent-400), var(--accent-600), var(--primary-400)); }
+        .topbar-left { flex: 1; }
+        .breadcrumb { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-500); }
+        .breadcrumb .current { color: var(--gray-800); font-weight: 500; }
+        .breadcrumb .separator { color: var(--gray-400); }
+        .search-box { flex: 1; max-width: 300px; position: relative; }
+        .search-box input { 
+            width: 100%; 
+            padding: 8px 32px 8px 12px; 
+            border: 1px solid var(--gray-200); 
+            border-radius: var(--radius-sm); 
+            font-size: 13px; 
+            background: rgba(255,255,255,0.8);
+        }
+        .search-box::after { 
+            content: '\1F50D'; 
+            position: absolute; 
+            right: 10px; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            color: var(--gray-400); 
+            font-size: 14px; 
+        }
+        .topbar-right { display: flex; align-items: center; gap: 8px; }
+        .btn { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 6px; 
+            padding: 8px 16px; 
+            border-radius: var(--radius-sm); 
+            font-size: 13px; 
+            font-weight: 500; 
+            transition: all var(--transition-fast); 
+            border: none; 
+            cursor: pointer; 
+            font-family: inherit;
+        }
+        .btn-sm { padding: 5px 12px; font-size: 12px; }
+        .btn-primary { background: var(--accent-500); color: #fff; }
+        .btn-primary:hover { background: var(--accent-600); box-shadow: 0 2px 8px rgba(76,175,80,0.35); }
+        .btn-outline { border: 1px solid var(--gray-300); color: var(--gray-600); background: #fff; }
+        .btn-outline:hover { border-color: var(--accent-300); color: var(--accent-700); }
+        .content-area { flex: 1; overflow-y: auto; padding: var(--content-padding); background: linear-gradient(180deg, #e8f5e9 0%, #f1fff4 50%, #e3f2e7 100%); }
+        .content-area::-webkit-scrollbar { width: 6px; }
+        .content-area::-webkit-scrollbar-track { background: transparent; }
+        .content-area::-webkit-scrollbar-thumb { background: var(--gray-300); border-radius: 3px; }
+        .page-header { margin-bottom: 24px; display: flex; align-items: flex-start; justify-content: space-between; }
+        .page-header-left { flex: 1; }
+        .page-title { font-size: 22px; font-weight: 700; color: var(--gray-900); margin-bottom: 4px; }
+        .page-desc { font-size: 13px; color: var(--gray-500); }
+        .card { 
+            background: rgba(255, 255, 255, 0.75); 
+            backdrop-filter: blur(12px); 
+            border-radius: var(--radius-md); 
+            box-shadow: var(--shadow-sm); 
+            border: 1px solid rgba(255, 255, 255, 0.5); 
+            overflow: hidden; 
+        }
+        .card-header { padding: 16px 20px; border-bottom: 1px solid var(--gray-100); display: flex; align-items: center; justify-content: space-between; }
+        .card-title { font-size: 15px; font-weight: 600; color: var(--gray-800); }
+        .card-body { padding: 20px; }
+        .collection-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+        .collection-item { padding: 20px; background: rgba(255,255,255,0.7); border-radius: var(--radius-sm); transition: all 0.15s ease; cursor: pointer; }
+        .collection-item:hover { background: rgba(255,255,255,0.9); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .collection-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+        .collection-title { font-size: 15px; font-weight: 600; color: var(--gray-800); }
+        .collection-tag { font-size: 11px; padding: 2px 8px; background: var(--accent-50); color: var(--accent-700); border-radius: 8px; }
+        .collection-type { font-size: 12px; color: var(--gray-500); margin-bottom: 8px; }
+        .collection-desc { font-size: 13px; color: var(--gray-600); line-height: 1.5; margin-bottom: 12px; }
+        .collection-meta { display: flex; gap: 16px; font-size: 11px; color: var(--gray-500); }
+        .collection-actions { display: flex; gap: 8px; margin-top: 12px; }
+        .action-btn { padding: 6px 12px; border-radius: var(--radius-sm); font-size: 12px; cursor: pointer; transition: all 0.15s ease; border: 1px solid var(--gray-200); background: #fff; color: var(--gray-600); }
+        .action-btn:hover { background: var(--danger); border-color: var(--danger); color: #fff; }
+        .action-btn.practice { border-color: var(--accent-300); color: var(--accent-700); }
+        .action-btn.practice:hover { background: var(--accent-500); border-color: var(--accent-500); color: #fff; }
+        .empty-state { text-align: center; padding: 60px 20px; }
+        .empty-icon { width: 80px; height: 80px; border-radius: 50%; background: var(--gray-100); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 40px; color: var(--gray-400); }
+        .empty-title { font-size: 18px; font-weight: 600; color: var(--gray-800); margin-bottom: 8px; }
+        .empty-desc { font-size: 14px; color: var(--gray-500); }
+        .modal-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; display: none; padding: 20px 0; overflow-y: auto; }
+        .modal-overlay.show { display: flex; }
+        .modal-content { width: 90%; max-width: 600px; background: #fff; border-radius: var(--radius-lg); padding: 24px; max-height: calc(100vh - 40px); overflow-y: auto; margin: auto; }
+        .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-shrink: 0; }
+        .modal-title { font-size: 18px; font-weight: 600; color: var(--gray-900); }
+        .modal-close { width: 32px; height: 32px; border-radius: 50%; background: var(--gray-100); display: flex; align-items: center; justify-content: center; cursor: pointer; }
+        /* 练习弹窗样式 */
+        .practice-overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 2000; display: none; }
+        .practice-overlay.show { display: flex; }
+        .practice-modal { width: 92%; max-width: 720px; background: #fff; border-radius: var(--radius-lg); padding: 28px; max-height: 85vh; overflow-y: auto; }
+        .practice-question { padding: 16px; background: var(--gray-50); border-radius: var(--radius-sm); margin-bottom: 12px; }
+        .practice-question .q-title { font-size: 14px; font-weight: 600; color: var(--gray-800); margin-bottom: 8px; }
+        .practice-question .q-options { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+        .practice-question .q-option { padding: 8px 12px; border: 1px solid var(--gray-200); border-radius: var(--radius-sm); font-size: 13px; cursor: pointer; transition: all 0.15s ease; }
+        .practice-question .q-option:hover { border-color: var(--accent-300); background: var(--accent-50); }
+        .practice-question .q-option.selected { border-color: var(--accent-500); background: var(--accent-50); color: var(--accent-700); font-weight: 500; }
+        .practice-question .q-option.correct { border-color: var(--success); background: var(--accent-50); color: var(--accent-700); }
+        .practice-question .q-option.wrong { border-color: var(--danger); background: #ffebee; color: var(--danger); }
+        .practice-question .q-answer { font-size: 13px; color: var(--accent-700); margin-top: 8px; padding: 8px; background: var(--accent-50); border-radius: var(--radius-sm); display: none; }
+        .practice-question .q-answer.show { display: block; }
+        .practice-question textarea { width: 100%; min-height: 80px; padding: 10px; border: 1px solid var(--gray-200); border-radius: var(--radius-sm); font-size: 13px; font-family: inherit; resize: vertical; }
+        .practice-question .q-textarea-answer { font-size: 13px; color: var(--gray-600); margin-top: 8px; display: none; }
+        .practice-question .q-textarea-answer.show { display: block; }
+        .practice-loading { text-align: center; padding: 40px; color: var(--gray-500); }
+        .practice-score { text-align: center; padding: 20px; background: linear-gradient(135deg, var(--accent-50), #e3f2fd); border-radius: var(--radius-md); margin-bottom: 16px; }
+        .practice-score .score-value { font-size: 36px; font-weight: 700; color: var(--accent-700); }
+        .practice-score .score-label { font-size: 13px; color: var(--gray-500); }
+    </style>
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <div class="logo-icon">&#x1F9E0;</div>
+                    <div>
+                        <div class="logo-text">花卷智批</div>
+                        <div class="logo-sub">学生端</div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section-title">主菜单</div>
+                <div class="nav-item" onclick="location.href='/student_overview'">
+                    <span class="nav-icon">&#x1F3E0;</span><span>学习概览</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_homework'">
+                    <span class="nav-icon">&#x1F4DD;</span><span>我的作业</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_result'">
+                    <span class="nav-icon">&#x2705;</span><span>批改结果</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_analysis'">
+                    <span class="nav-icon">&#x1F4CC;</span><span>学习分析</span>
+                </div>
+                <div class="nav-section-title">学习工具</div>
+                <div class="nav-item" onclick="location.href='/student_knowledge'">
+                    <span class="nav-icon">&#x1F4DA;</span><span>知识库</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_wrongbook'">
+                    <span class="nav-icon">&#x1F4DC;</span><span>错题本</span>
+                </div>
+                <div class="nav-item active">
+                    <span class="nav-icon">&#x2B50;</span><span>知识点收藏</span>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar" id="user-avatar">张</div>
+                    <div class="user-details">
+                        <div class="user-name" id="student-name">张小明</div>
+                        <div class="user-role">初一(1)班</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-area">
+            <div class="topbar">
+                <div class="topbar-left">
+                    <div class="breadcrumb">
+                        <span>学生端</span>
+                        <span class="separator">/</span>
+                        <span class="current">我的收藏</span>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="搜索收藏..." id="search-input" onkeyup="searchCollections()">
+                </div>
+                <div class="topbar-right">
+                    <button class="btn btn-outline" onclick="logout()">
+                        <span>&#x27AA;</span>退出
+                    </button>
+                </div>
+            </div>
+
+            <div class="content-area">
+                <div class="page-header">
+                    <h1 class="page-title">&#x2B50; 知识点收藏</h1>
+                    <p class="page-desc">查看和管理您收藏的知识点和题目</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <span class="card-title">收藏列表</span>
+                        <span style="font-size: 13px; color: var(--gray-500);">共 <span id="result-count">6</span> 条收藏</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="collection-list" id="collection-list">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <span class="modal-title" id="modal-title">收藏详情</span>
+                <div class="modal-close" onclick="closeModal()">&#x2715;</div>
+            </div>
+            <div class="modal-body" id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <!-- 练习弹窗 -->
+    <div class="practice-overlay" id="practice-overlay" onclick="closePractice()">
+        <div class="practice-modal" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <span class="modal-title" id="practice-title">知识点练习</span>
+                <div class="modal-close" onclick="closePractice()">&#x2715;</div>
+            </div>
+            <div id="practice-body">
+                <div class="practice-loading">
+                    <div style="font-size:28px;margin-bottom:8px;">&#x1F4DD;</div>
+                    <div>正在生成练习题...</div>
+                </div>
+            </div>
+            <div id="practice-actions" style="display:none;margin-top:16px;gap:12px;justify-content:flex-end;">
+                <button class="btn btn-outline" id="btn-show-answer" onclick="showAllAnswers()" style="display:none;">显示答案</button>
+                <button class="btn btn-primary" id="btn-submit-practice" onclick="submitPractice()" style="display:none;">提交答案</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let collectionData = [];  // 从 API 动态加载
+        let favoritesLoaded = false;
+
+        async function loadPage() {
+            const token = localStorage.getItem('token');
+            if (!token) {
+                window.location.href = '/';
+                return;
+            }
+
+            const userData = await fetchData('/api/user/me', token);
+            if (userData) {
+                document.getElementById('student-name').textContent = userData.username;
+                document.getElementById('user-avatar').textContent = userData.username.charAt(0);
+            }
+
+            await loadCollections();
+        }
+
+        async function loadCollections() {
+            const token = localStorage.getItem('token');
+            // 先从 RAG 知识库加载数据作为收藏来源
+            const result = await fetchData('/api/student/knowledge-favorites', token);
+            
+            if (result && result.success && result.data) {
+                // 从后端获取真实收藏
+                collectionData = result.data.map((item, i) => ({
+                    id: item.collection_id || item.doc_id || item.id || i + 1,
+                    title: item.knowledge_point || item.title || item.topic || '知识条目',
+                    type: item.master_status === 'mastered' ? '已掌握' : '学习中',
+                    category: item.subject || item.category || item.subcategory || '知识库',
+                    desc: (item.chapter || item.content_preview || item.explanation || '点击查看详情').substring(0, 100),
+                    content: item.source_homework ? '来源: ' + item.source_homework : (item.content || item.explanation || ''),
+                    added_time: item.collection_time || item.added_time || item.created_at || '',
+                    source_score: item.source_score || 0,
+                    view_count: item.view_count || 0
+                }));
+            } else {
+                // 降级：从 RAG 取几条数据作为示例
+                const ragResult = await fetchData('/api/rag/knowledge-list?page_size=6', token);
+                if (ragResult && ragResult.success && ragResult.data && ragResult.data.items) {
+                    collectionData = ragResult.data.items.map((item, i) => ({
+                        id: item.doc_id || i + 1,
+                        title: item.title || item.knowledge_point || '知识条目',
+                        type: '知识点',
+                        category: item.subcategory || item.category || item.subject || '知识库',
+                        desc: (item.content_preview || '').substring(0, 100) || '点击查看详情',
+                        content: item.content_preview || '',
+                        added_time: '',
+                        source_score: 0,
+                        view_count: 0
+                    }));
+                } else {
+                    collectionData = [];
+                }
+            }
+            
+            favoritesLoaded = true;
+            renderCollectionList();
+        }
+
+        async function fetchData(url, token) {
+            try {
+                const response = await fetch(`${window.location.origin}${url}`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (!response.ok) throw new Error('Network error');
+                return await response.json();
+            } catch (e) {
+                console.error('Fetch error:', e);
+                return null;
+            }
+        }
+
+        function renderCollectionList() {
+            const keyword = document.getElementById('search-input').value.toLowerCase();
+            
+            let filtered = collectionData;
+            if (keyword) {
+                filtered = filtered.filter(item => 
+                    item.title.toLowerCase().includes(keyword) ||
+                    (item.desc || '').toLowerCase().includes(keyword) ||
+                    (item.category || '').toLowerCase().includes(keyword)
+                );
+            }
+
+            const container = document.getElementById('collection-list');
+            document.getElementById('result-count').textContent = filtered.length;
+            
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state" style="grid-column: span 2;">
+                        <div class="empty-icon">&#x1F4D6;</div>
+                        <div class="empty-title">暂无收藏</div>
+                        <div class="empty-desc">浏览知识库并收藏感兴趣的内容</div>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filtered.map(item => `
+                <div class="collection-item" onclick="openCollection('${item.id}')">
+                    <div class="collection-header">
+                        <span class="collection-title">${item.title}</span>
+                        <span class="collection-tag">${item.type}</span>
+                    </div>
+                    <div class="collection-type">${item.category}</div>
+                    <div class="collection-desc">${item.desc}</div>
+                    <div class="collection-meta">
+                        <span>&#x1F4C5; ${item.added_time || '最近添加'}</span>
+                        ${item.source_score ? '<span>&#x1F3AF; 来源分数 ' + item.source_score + '</span>' : ''}
+                        ${item.view_count > 0 ? '<span>&#x1F441; 查看 ' + item.view_count + ' 次</span>' : ''}
+                    </div>
+                    <div class="collection-actions">
+                        <button class="action-btn practice" onclick="event.stopPropagation(); startPractice('${item.id}')">去练习</button>
+                        <button class="action-btn" onclick="event.stopPropagation(); deleteCollection('${item.id}')">取消收藏</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        let currentCollectionId = null;
+
+        function openCollection(id) {
+            const item = collectionData.find(i => i.id === id);
+            if (item) {
+                currentCollectionId = id;
+                document.getElementById('modal-title').textContent = item.title;
+                document.getElementById('modal-body').innerHTML = `
+                    <div style="font-size: 13px; color: var(--gray-500); margin-bottom: 16px;">${item.type} · ${item.category}</div>
+                    <p style="font-size: 14px; color: var(--gray-700); line-height: 1.7; margin-bottom: 16px;">${item.desc}</p>
+                    <div style="padding-top: 16px; border-top: 1px solid var(--gray-200);">
+                        ${item.content}
+                    </div>
+                    <div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--gray-200); display: flex; justify-content: flex-end; gap: 10px;">
+                        <button class="action-btn" onclick="closeModal()">关闭</button>
+                        <button class="action-btn practice" onclick="startPractice(currentCollectionId); closeModal();">去练习</button>
+                    </div>
+                `;
+                document.getElementById('modal-overlay').classList.add('show');
+            }
+        }
+
+        async function deleteCollection(id) {
+            const index = collectionData.findIndex(i => i.id === id);
+            if (index > -1) {
+                collectionData.splice(index, 1);
+                try {
+                    const token = localStorage.getItem('token');
+                    await fetch(`${window.location.origin}/api/student/knowledge-favorites/${id}`, {
+                        method: 'DELETE',
+                        headers: { 'Authorization': `Bearer ${token}` }
+                    });
+                } catch (e) {
+                    console.warn('API调用失败，已降级为前端操作:', e);
+                }
+                renderCollectionList();
+            }
+        }
+
+        function searchCollections() {
+            renderCollectionList();
+        }
+
+        function closeModal() {
+            document.getElementById('modal-overlay').classList.remove('show');
+        }
+
+        // ==================== 练习功能 ====================
+        let practiceQuestions = [];
+        let practiceAnswers = {};  // { questionIndex: selectedOption }
+        let practiceSubmitted = false;
+
+        async function startPractice(itemId) {
+            const item = collectionData.find(i => i.id === itemId);
+            if (!item) return;
+
+            // 打开练习弹窗
+            document.getElementById('practice-title').textContent = '练习: ' + item.title;
+            document.getElementById('practice-body').innerHTML = `
+                <div class="practice-loading">
+                    <div style="font-size:28px;margin-bottom:8px;">&#x1F4DD;</div>
+                    <div>正在生成练习题，请稍候...</div>
+                </div>`;
+            document.getElementById('practice-actions').style.display = 'none';
+            document.getElementById('practice-overlay').classList.add('show');
+
+            practiceQuestions = [];
+            practiceAnswers = {};
+            practiceSubmitted = false;
+
+            const token = localStorage.getItem('token');
+
+            // 优先使用 AI 智能出题
+            let result = null;
+            try {
+                const resp = await fetch(`${window.location.origin}/api/student/generate-questions-ai`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        subject: item.category || '综合',
+                        knowledge_points: item.title,
+                        difficulty: 'medium',
+                        count: 5
+                    })
+                });
+                if (resp.ok) {
+                    result = await resp.json();
+                }
+            } catch (e) {
+                console.warn('AI出题失败，尝试题库出题:', e);
+            }
+
+            // 标准化 AI 出题结果（data.questions → questions，字段对齐）
+            let questions = null;
+            if (result && result.success) {
+                const raw = result.questions || (result.data && result.data.questions) || [];
+                if (raw.length > 0) {
+                    questions = raw.map(q => normalizeQuestion(q));
+                }
+            }
+
+            // AI 出题失败时降级到题库
+            if (!questions || questions.length === 0) {
+                try {
+                    const resp = await fetch(`${window.location.origin}/api/student/generate-questions`, {
+                        method: 'POST',
+                        headers: {
+                            'Authorization': `Bearer ${token}`,
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            topic: item.title,
+                            count: 5,
+                            difficulty: 2
+                        })
+                    });
+                    if (resp.ok) {
+                        result = await resp.json();
+                    }
+                } catch (e) {
+                    console.warn('题库出题也失败:', e);
+                }
+                if (result && result.success && result.questions && result.questions.length > 0) {
+                    questions = result.questions.map(q => normalizeQuestion(q));
+                }
+            }
+
+            if (!questions || questions.length === 0) {
+                // 最终降级：本地模拟生成题目
+                const mockQuestions = generateMockQuestions(item.title);
+                if (mockQuestions.length > 0) {
+                    questions = mockQuestions.map(q => ({
+                        question_type: q.question_type,
+                        content: q.content,
+                        options: q.options,
+                        reference_answer: q.reference_answer,
+                        explanation: q.explanation || ''
+                    }));
+                }
+            }
+
+            if (!questions || questions.length === 0) {
+                document.getElementById('practice-body').innerHTML = `
+                    <div style="text-align:center;padding:40px;color:var(--gray-500);">
+                        <div style="font-size:32px;margin-bottom:8px;">&#x1F614;</div>
+                        <div>暂时无法生成练习题，请稍后再试</div>
+                    </div>`;
+                return;
+            }
+
+            practiceQuestions = questions;
+            renderPracticeQuestions();
+        }
+
+        // 将不同来源的题目统一为前端所需格式
+        function normalizeQuestion(q) {
+            // 统一 question_type → 只有两种：single_choice / short_answer
+            let qType = q.question_type || 'single_choice';
+            if (qType === 'single') qType = 'single_choice';
+            if (qType === 'multiple' || qType === 'multi_choice') qType = 'single_choice';
+            // fill / calculation / essay 都作为简答题处理
+            if (['fill', 'calculation', 'essay'].includes(qType)) qType = 'short_answer';
+
+            // 统一 options 格式为 [{label, text}]
+            let options = [];
+            if (q.options && q.options.length > 0) {
+                if (typeof q.options[0] === 'string') {
+                    const labels = ['A', 'B', 'C', 'D', 'E', 'F'];
+                    options = q.options.map((opt, i) => ({ label: labels[i] || String(i+1), text: String(opt) }));
+                } else if (q.options[0] && q.options[0].label !== undefined) {
+                    options = q.options;
+                }
+            }
+            // 如果题型被归为选择题但没有选项，也降级为简答题
+            if (qType === 'single_choice' && options.length === 0) {
+                qType = 'short_answer';
+            }
+
+            // 统一答案字段
+            const answer = q.reference_answer || q.correct_answer || q.answer || '--';
+
+            return {
+                question_type: qType,
+                content: q.content || q.question || '',
+                options: options,
+                reference_answer: answer,
+                explanation: q.explanation || q.analysis || ''
+            };
+        }
+
+        function renderPracticeQuestions() {
+            const container = document.getElementById('practice-body');
+            const actionsEl = document.getElementById('practice-actions');
+            const btnShow = document.getElementById('btn-show-answer');
+            const btnSubmit = document.getElementById('btn-submit-practice');
+
+            let html = '';
+            practiceQuestions.forEach((q, idx) => {
+                const typeLabel = q.question_type === 'single_choice' ? '单选题' : '简答题';
+                const safeContent = escapeHtml(q.content || '');
+                html += `<div class="practice-question" id="pq-${idx}">
+                    <div class="q-title">${idx + 1}. [${typeLabel}] ${safeContent}</div>`;
+
+                if (q.question_type === 'single_choice' && q.options && q.options.length > 0) {
+                    html += `<div class="q-options">`;
+                    q.options.forEach(opt => {
+                        const safeText = escapeHtml(opt.text || '');
+                        html += `<div class="q-option" data-idx="${idx}" data-label="${opt.label}" onclick="selectOption(${idx}, '${opt.label}')">${opt.label}. ${safeText}</div>`;
+                    });
+                    html += `</div>`;
+                } else {
+                    html += `<textarea placeholder="请输入你的答案..." oninput="practiceAnswers[${idx}]=this.value"></textarea>`;
+                    const safeAnswer = escapeHtml(q.reference_answer || '暂无');
+                    html += `<div class="q-textarea-answer" id="answer-${idx}"><strong>参考答案：</strong>${safeAnswer}</div>`;
+                }
+
+                const safeRef = escapeHtml(q.reference_answer || '--');
+                html += `<div class="q-answer" id="choice-answer-${idx}">正确答案: ${safeRef}</div>`;
+                html += `</div>`;
+            });
+
+            container.innerHTML = html;
+            actionsEl.style.display = 'flex';
+            btnShow.style.display = 'inline-flex';
+            btnSubmit.style.display = 'inline-flex';
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function selectOption(questionIdx, optionLabel) {
+            if (practiceSubmitted) return;
+            practiceAnswers[questionIdx] = optionLabel;
+
+            // 更新选中状态
+            const options = document.querySelectorAll(`#pq-${questionIdx} .q-option`);
+            options.forEach(el => {
+                el.classList.remove('selected');
+                if (el.textContent.startsWith(optionLabel + '.')) {
+                    el.classList.add('selected');
+                }
+            });
+        }
+
+        function submitPractice() {
+            if (practiceSubmitted) return;
+            practiceSubmitted = true;
+
+            let correctCount = 0;
+            let totalChoice = 0;
+
+            practiceQuestions.forEach((q, idx) => {
+                if (q.question_type === 'single_choice') {
+                    totalChoice++;
+                    const userAnswer = practiceAnswers[idx];
+                    const correct = q.reference_answer;
+                    const options = document.querySelectorAll(`#pq-${idx} .q-option`);
+
+                    options.forEach(el => {
+                        const label = el.textContent.split('.')[0];
+                        el.style.cursor = 'default';
+                        if (label === correct) {
+                            el.classList.add('correct');
+                        }
+                        if (userAnswer && label === userAnswer && userAnswer !== correct) {
+                            el.classList.add('wrong');
+                        }
+                    });
+
+                    if (userAnswer === correct) {
+                        correctCount++;
+                    }
+                }
+            });
+
+            // 显示分数
+            const total = practiceQuestions.length;
+            const choiceCorrect = correctCount;
+            const score = totalChoice > 0 ? Math.round((choiceCorrect / totalChoice) * 100) : 0;
+
+            let scoreHtml = `<div class="practice-score">
+                <div class="score-value">${score}</div>
+                <div class="score-label">选择题正确率 (${choiceCorrect}/${totalChoice}) · 共${total}题</div>
+            </div>`;
+
+            document.getElementById('practice-body').insertAdjacentHTML('afterbegin', scoreHtml);
+
+            // 显示简答题参考答案
+            practiceQuestions.forEach((q, idx) => {
+                if (q.question_type !== 'single_choice') {
+                    const answerEl = document.getElementById(`answer-${idx}`);
+                    if (answerEl) answerEl.classList.add('show');
+                }
+            });
+
+            // 隐藏提交按钮，改变显示答案按钮文字
+            document.getElementById('btn-submit-practice').style.display = 'none';
+            document.getElementById('btn-show-answer').textContent = '查看所有答案';
+        }
+
+        function showAllAnswers() {
+            practiceQuestions.forEach((q, idx) => {
+                const answerEl = document.getElementById(`choice-answer-${idx}`);
+                if (answerEl) answerEl.classList.add('show');
+                const textareaAnswerEl = document.getElementById(`answer-${idx}`);
+                if (textareaAnswerEl) textareaAnswerEl.classList.add('show');
+            });
+        }
+
+        function closePractice() {
+            document.getElementById('practice-overlay').classList.remove('show');
+            practiceQuestions = [];
+            practiceAnswers = {};
+            practiceSubmitted = false;
+        }
+
+        // ==================== 本地模拟生成题目（兜底方案） ====================
+        function generateMockQuestions(topic) {
+            const allQuestions = {
+                '管理': [
+                    { question_type: 'single_choice', content: '科学管理理论的提出者是？', options: [{label:'A',text:'法约尔'},{label:'B',text:'泰勒'},{label:'C',text:'韦伯'},{label:'D',text:'梅奥'}], reference_answer: 'B', explanation: '泰勒（Frederick Taylor）是科学管理理论的奠基人，被称为"科学管理之父"。' },
+                    { question_type: 'single_choice', content: '赫茨伯格双因素理论中，以下哪项属于激励因素？', options: [{label:'A',text:'工资待遇'},{label:'B',text:'公司政策'},{label:'C',text:'工作成就感'},{label:'D',text:'人际关系'}], reference_answer: 'C', explanation: '激励因素包括工作成就感、认可、责任、晋升和发展等内在因素。' },
+                    { question_type: 'single_choice', content: '马斯洛需求层次中最高层次的需求是？', options: [{label:'A',text:'尊重需求'},{label:'B',text:'社交需求'},{label:'C',text:'自我实现需求'},{label:'D',text:'安全需求'}], reference_answer: 'C', explanation: '马斯洛将需求分为五个层次，从低到高依次为生理、安全、社交、尊重和自我实现。' },
+                    { question_type: 'short_answer', content: '请简述泰勒科学管理理论的四大原则。', options: [], reference_answer: '1)工作定额化（时间-动作研究）；2)标准化操作方法；3)差别计件工资制；4)职能工长制。', explanation: '核心是通过科学方法替代经验判断，提高劳动生产率。' },
+                    { question_type: 'short_answer', content: '请比较马斯洛需求层次理论与赫茨伯格双因素理论的异同。', options: [], reference_answer: '相同点：都关注人的需求。不同点：马斯洛是通用需求层次模型（5层），赫茨伯格区分保健因素和激励因素，针对工作场景。', explanation: '马斯洛低层需求≈保健因素，高层需求≈激励因素。' }
+                ],
+                '科学': [
+                    { question_type: 'single_choice', content: '科学管理理论的提出者是？', options: [{label:'A',text:'法约尔'},{label:'B',text:'泰勒'},{label:'C',text:'韦伯'},{label:'D',text:'梅奥'}], reference_answer: 'B', explanation: '泰勒是科学管理之父。' },
+                    { question_type: 'single_choice', content: '泰勒的科学管理核心不包括？', options: [{label:'A',text:'工作定额化'},{label:'B',text:'标准化'},{label:'C',text:'差别计件工资'},{label:'D',text:'人际关系管理'}], reference_answer: 'D', explanation: '人际关系管理是梅奥人群关系学派的内容。' },
+                    { question_type: 'short_answer', content: '请说明差别计件工资制的运作原理。', options: [], reference_answer: '完成或超过标准产量获高工资率，未达标获低工资率，激励工人提高产量。', explanation: '通过经济激励推动生产效率。' }
+                ],
+                '决策': [
+                    { question_type: 'single_choice', content: '决策过程的第一步通常是？', options: [{label:'A',text:'拟定方案'},{label:'B',text:'识别问题'},{label:'C',text:'选择方案'},{label:'D',text:'执行评价'}], reference_answer: 'B', explanation: '识别问题是决策的起点。' },
+                    { question_type: 'single_choice', content: 'SWOT分析中O代表？', options: [{label:'A',text:'优势'},{label:'B',text:'机会'},{label:'C',text:'劣势'},{label:'D',text:'威胁'}], reference_answer: 'B', explanation: 'SWOT = Strengths, Weaknesses, Opportunities, Threats。' },
+                    { question_type: 'short_answer', content: '请描述理性决策模型的六个基本步骤。', options: [], reference_answer: '1)识别问题→2)确定目标→3)拟定方案→4)评估方案→5)选择最优→6)实施并评价。', explanation: '理性决策模型强调逻辑分析和系统化流程。' }
+                ],
+                '组织': [
+                    { question_type: 'single_choice', content: '法约尔提出的五大管理职能中，核心职能是？', options: [{label:'A',text:'计划'},{label:'B',text:'组织'},{label:'C',text:'指挥'},{label:'D',text:'协调'}], reference_answer: 'A', explanation: '计划是管理的基础职能。' },
+                    { question_type: 'single_choice', content: '事业部制组织结构的主要优点是？', options: [{label:'A',text:'统一指挥'},{label:'B',text:'灵活响应市场'},{label:'C',text:'职能专业化'},{label:'D',text:'减少层级'}], reference_answer: 'B', explanation: '事业部制按产品/地区划分，能快速响应市场变化。' },
+                    { question_type: 'short_answer', content: '请比较直线职能制与事业部制的适用场景。', options: [], reference_answer: '直线职能制适合中小型稳定企业；事业部制适合大型多元化企业。', explanation: '选择组织结构需考虑企业规模、产品多样性和环境变化速度。' }
+                ],
+                '领导': [
+                    { question_type: 'single_choice', content: '费德勒权变理论中不包含的情境因素是？', options: [{label:'A',text:'上下级关系'},{label:'B',text:'任务结构'},{label:'C',text:'职位权力'},{label:'D',text:'组织规模'}], reference_answer: 'D', explanation: '三个情境因素是上下级关系、任务结构和职位权力。' },
+                    { question_type: 'single_choice', content: '变革型领导的核心特征是？', options: [{label:'A',text:'严格监控'},{label:'B',text:'物质激励'},{label:'C',text:'愿景激励'},{label:'D',text:'维持现状'}], reference_answer: 'C', explanation: '变革型领导通过愿景和价值观激励追随者超越自我利益。' },
+                    { question_type: 'short_answer', content: '请解释情境领导理论的四种领导风格。', options: [], reference_answer: 'R1低能低愿→指导型；R2低能高愿→教练型；R3高能低愿→支持型；R4高能高愿→授权型。', explanation: '领导风格应随下属成熟度调整。' }
+                ],
+                '激励': [
+                    { question_type: 'single_choice', content: '期望理论M=E×I×V中V代表？', options: [{label:'A',text:'期望值'},{label:'B',text:'工具性'},{label:'C',text:'效价'},{label:'D',text:'激励强度'}], reference_answer: 'C', explanation: 'V=Valence（效价/吸引力）。' },
+                    { question_type: 'short_answer', content: '请运用期望理论分析高奖金不一定带来高绩效的原因。', options: [], reference_answer: 'M=E×I×V，若E(努力→绩效期望)低、I(绩效→奖励关系)弱或V(奖励价值)低，高奖金也无激励效果。', explanation: '三个变量缺一不可。' }
+                ],
+                '综合': [
+                    { question_type: 'single_choice', content: '管理的本质是？', options: [{label:'A',text:'控制'},{label:'B',text:'协调'},{label:'C',text:'指挥'},{label:'D',text:'计划'}], reference_answer: 'B', explanation: '管理是通过协调他人活动实现组织目标的过程。' },
+                    { question_type: 'single_choice', content: '目标管理法（MBO）的提出者是？', options: [{label:'A',text:'德鲁克'},{label:'B',text:'泰勒'},{label:'C',text:'法约尔'},{label:'D',text:'韦伯'}], reference_answer: 'A', explanation: '彼得·德鲁克于1954年在《管理的实践》中提出目标管理。' },
+                    { question_type: 'short_answer', content: '请简述管理的基本职能及其相互关系。', options: [], reference_answer: '计划、组织、领导、控制四大职能相互关联、循环往复，共同构成管理过程。', explanation: '各职能不是孤立的，而是相互影响、相互支持的有机整体。' }
+                ]
+            };
+
+            // 根据topic关键词匹配
+            for (const key of Object.keys(allQuestions)) {
+                if (topic.includes(key)) {
+                    return allQuestions[key];
+                }
+            }
+
+            // 默认返回综合练习
+            return allQuestions['综合'];
+        }
+
+        function logout() {
+            localStorage.removeItem('token');
+            localStorage.removeItem('role');
+            window.location.href = '/';
+        }
+
+        document.addEventListener('DOMContentLoaded', loadPage);
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+[
+  {
+    "collection_id": "col002",
+    "student_id": "student1",
+    "point_id": "kp003",
+    "knowledge_point": "法拉第电磁感应定律",
+    "source_homework": "物理：电磁感应实验报告",
+    "source_score": 92,
+    "master_status": "mastered",
+    "collection_time": "2026-05-11",
+    "view_count": 5
+  },
+  {
+    "collection_id": "col003",
+    "student_id": "student1",
+    "point_id": "kp001",
+    "knowledge_point": "导数的定义与几何意义",
+    "source_homework": "高等数学：微积分第二单元测试",
+    "source_score": 85,
+    "master_status": "reviewing",
+    "collection_time": "2026-06-10",
+    "view_count": 0
+  }
+]

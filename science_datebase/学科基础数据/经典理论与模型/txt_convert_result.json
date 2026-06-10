@@ -1,0 +1,106 @@
+[
+  {
+    "file_name": "供应链网络优化模型.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\供应链网络优化模型.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "供应链网络优化模型（Supply Chain Network Optimization Model） 定义：对供应链节点（工厂、仓库、客户等）进行布局设计与流量分配的优化模型，核心是平衡建设成本、运营成本与服务效率，实现全链路优化。适用条件：多节点、多产品、多渠道的供应链体系；需优化节点选址、运输路径、资源分配；存在明确的产能、运力、需求约束。假设说明：节点间运输成本、建设成本已知且固定；市场需求稳定或概率分布已知；供应链各节点产能 / 仓储能力有限；物流路径可选且无不可控干扰。实际用到的维基百科出处：英文维基百科 “Supply chain network optimization” 条目（https://en.wikipedia.org/wiki/Supply_chain_network_optimization）；中文维基百科无独立条目，相关内容取自 “供应链管理” 条目（https://zh.wikipedia.org/zh-cn/供应链管理）“优化模型” 小节实际用到的学科专业百科出处：《供应链管理百科全书》（Encyclopedia of Supply Chain Management）“Network Optimization” 章节，Sage Publications 出版，编者 John W. Toomey"
+  },
+  {
+    "file_name": "决策科学方法论.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\决策科学方法论.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "决策科学方法论（Decision Science Methodology） 定义：遵循 “问题定义→方案设计→评估选择→执行反馈” 的理性决策流程，通过系统化、科学化方法降低决策风险，提升决策合理性的方法论体系。适用条件：各类确定性 / 不确定性决策问题；需多方案比选的复杂场景（如项目投资、战略规划）；决策结果对目标实现有重要影响且存在风险。假设说明：决策目标明确（可量化或定性描述）；可设计多个可行方案；每个方案的收益、成本、风险可评估；决策过程可迭代优化（基于反馈调整）。实际用到的维基百科出处：中文维基百科 “决策科学” 条目（https://zh.wikipedia.org/zh-cn/决策科学）；英文维基百科 “Decision science” 条目（https://en.wikipedia.org/wiki/Decision_science）实际用到的学科专业百科出处：《管理科学百科全书》（Encyclopedia of Management Science）“Decision Science Methodology” 章节，Springer 出版，编者 Ali Emrouznejad、Michael J. Ryan"
+  },
+  {
+    "file_name": "决策树_核心信息_维基百科_20260129.txt.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\决策树_核心信息_维基百科_20260129.txt.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "决策树（Decision Tree） 定义：树状结构的决策支持工具与预测模型，通过决策节点、机会节点、终结点的组合，呈现属性与结果的映射关系，整合资源代价、风险与随机事件结果。适用条件：需分类（离散结果）或回归（连续结果）的预测场景；决策过程可按属性逐步拆分；需直观解读决策逻辑（如企业投资、运营调度）。假设说明：属性与结果存在明确关联；节点分割后子样本纯度逐步提升；无后效性，后续决策仅依赖当前节点的属性特征；分类 / 回归规则在数据范围内通用。实际用到的维基百科出处：中文维基百科 “决策树” 条目（https://zh.wikipedia.org/zh-cn/决策树）；英文维基百科 “Decision tree” 条目（https://en.wikipedia.org/wiki/Decision_tree）实际用到的学科专业百科出处：《管理科学百科全书》（Encyclopedia of Management Science）“Decision Trees” 章节，Springer 出版，编者 Ali Emrouznejad、Michael J. Ryan"
+  },
+  {
+    "file_name": "库存控制模型.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\库存控制模型.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "库存控制模型（Inventory Control Model） 定义：平衡库存持有成本、订货成本、缺货成本的补货决策模型，涵盖经济订货量（EOQ）、定期补货、定量补货等经典形式，核心是实现库存效率最优。适用条件：需持续补货的库存管理场景；存在明确的持有成本（仓储、损耗）、订货成本（采购、运输）；需求可预测（确定型）或随机分布（随机型）。假设说明：确定型模型中需求稳定且已知；补货提前期固定，无缺货延迟；订货成本固定，单位持有成本不变；商品无损耗、无保质期限制（基础模型假设）。实际用到的维基百科出处：中文维基百科 “库存管理” 条目（https://zh.wikipedia.org/zh-cn/库存管理）“库存模型” 小节；英文维基百科 “Inventory control” 条目（https://en.wikipedia.org/wiki/Inventory_control）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Inventory Control Models” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "排队论模型.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\排队论模型.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "排队论模型（Queuing Theory Model） 定义：研究排队系统（服务台 + 顾客）效率的数学方法，核心是分析顾客到达规律、服务效率与排队长度的关系，优化服务资源配置。适用条件：顾客随机到达、服务台随机服务的场景（如物流分拣、银行窗口服务）；需提升服务效率（减少等待时间）或降低资源闲置率；存在明确的服务台数量、服务规则约束。假设说明：顾客到达服从泊松分布，服务时间服从指数分布（经典假设）；服务规则为先到先服务（FCFS）；顾客源无限，服务台无闲置时可排队等待。实际用到的维基百科出处：中文维基百科 “排队论” 条目（https://zh.wikipedia.org/zh-cn/排队论）；英文维基百科 “Queuing theory” 条目（https://en.wikipedia.org/wiki/Queuing_theory）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Queuing Theory” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "系统工程原理.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\系统工程原理.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "系统工程原理（Systems Engineering Principles） 定义：以整体优化为核心的跨学科方法论，将研究对象视为有机整体，通过多要素协同、流程化分析、系统化设计，解决复杂系统的规划、设计、运行与优化问题。适用条件：研究对象为多要素、多环节构成的复杂系统（如供应链、智能制造系统）；需实现整体最优而非局部最优；涉及系统全生命周期管理（规划 - 设计 - 运营 - 评估）。假设说明：系统各要素间存在相互关联、制约关系；系统具有整体性、层次性、动态性；可通过定量 + 定性结合的方法分析要素互动；优化目标明确且可量化（如效率、成本）。实际用到的维基百科出处：中文维基百科 “系统工程” 条目（https://zh.wikipedia.org/zh-cn/系统工程）；英文维基百科 “Systems engineering” 条目（https://en.wikipedia.org/wiki/Systems_engineering）实际用到的学科专业百科出处：《系统工程百科》（Encyclopedia of Systems Engineering）“Fundamental Principles” 章节，Wiley 出版，编者 Andrew P. Sage、James E. Armstrong"
+  },
+  {
+    "file_name": "线性规划_维基百科_20260129.txt.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\线性规划_维基百科_20260129.txt.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "线性规划（Linear Programming, LP） 定义：通过线性目标函数和线性等式 / 不等式约束条件，在有限资源下寻求最优结果（如利润最大化、成本最小化）的数学优化方法，可行解域为凸多胞形，最优解（若存在）必位于该图形顶点。适用条件：目标函数与所有约束条件均为线性表达式；决策变量为非负实数；需解决资源优化配置类问题（如生产计划、物流分配）。假设说明：资源总量已知且有限；决策变量相互独立、无干扰；需求、成本等关键因素固定，无不确定性；线性关系在决策范围内始终成立。实际用到的维基百科出处：中文维基百科 “线性规划” 条目（https://zh.wikipedia.org/zh-cn/线性规划）；英文维基百科 “Linear programming” 条目（https://en.wikipedia.org/wiki/Linear_programming）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Linear Programming” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "运筹学核心思想.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\运筹学核心思想.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "运筹学核心思想（Operations Research Core Ideas） 定义：运用数学、统计学、逻辑学等工具，将复杂决策问题转化为可量化的数学模型，实现资源最优配置、过程最优规划、系统最优运营的科学思想，是管理科学的核心基础。适用条件：存在有限资源约束的决策问题；目标可量化（如利润、效率、成本）；决策变量与目标、约束间的关系可通过数学表达式描述。假设说明：资源总量有限且可量化；决策环境可简化，关键影响因素可提取；模型可近似反映实际问题；最优解或满意解可通过算法求解。实际用到的维基百科出处：中文维基百科 “运筹学” 条目（https://zh.wikipedia.org/zh-cn/运筹学）；英文维基百科 “Operations research” 条目（https://en.wikipedia.org/wiki/Operations_research）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Foundational Concepts” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "整数规划_维基百科_20260129.txt.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\整数规划_维基百科_20260129.txt.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "整数规划（Integer Programming, IP） 定义：线性规划的特殊形式，要求部分或全部决策变量为整数，狭义常指整数线性规划（ILP），其目标函数和非整数约束均保持线性，核心是解决离散决策问题。适用条件：需整数解的优化场景（如设施数量、人员排班数）；可转化为线性规划模型但需补充整数约束；包含 “是 / 否” 类二元决策（0-1 整数规划）。假设说明：继承线性规划的所有基础假设；决策变量为整数（纯整数规划）或部分为整数（混合整数规划）；0-1 规划中变量仅取 0 或 1，分别代表 “舍弃” 或 “选择”。实际用到的维基百科出处：中文维基百科 “整数规划” 条目（https://zh.wikipedia.org/zh-cn/整数规划）；英文维基百科 “Integer programming” 条目（https://en.wikipedia.org/wiki/Integer_programming）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Integer Programming” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "动态规划_核心信息_维基百科_20260129.txt.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\动态规划_核心信息_维基百科_20260129.txt.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "一、核心定义 动态规划（英语：Dynamic Programming，简称 DP）是一种求解复杂问题的数学优化方法，核心逻辑是将原问题分解为多个相对简单的子问题，通过求解子问题并记忆化存储结果，避免重复计算，最终整合得到原问题的最优解。其广泛应用于管理科学、计算机科学、经济学等领域，求解效率远高于朴素解法。 二、适用条件（三大核心前提） 1. 最优子结构性质：问题的最优解包含其子问题的最优解，局部最优可推导全局最优（满足最优化原理）。 2. 无后效性：子问题的解一旦确定，就不受后续更大问题的求解决策影响，仅依赖当前状态。 3. 子问题重叠性质：递归求解时会重复产生相同子问题，通过记忆化存储可大幅降低时间复杂度。  三、管科专属应用场景（贴合学科实践） • 供应链与库存管理：多周期库存动态调配（如季节性商品补货量规划）、供应链节点间资源分配。 • 生产运营优化：多阶段生产计划制定、设备维护调度、钢条切割 / 物料裁剪等资源利用优化。 • 项目管理：项目进度规划、多任务优先级排序、资源受限的项目组合选择。 • 物流与路径规划：多节点物流路径优化、车辆调度中的多阶段决策问题。 • 其他场景：背包问题（如资源有限下的项目 / 物品选择）、最长公共子序列（如流程优化中的相似性分析）。  四、求解核心思想与关键逻辑 1. 子问题分解：将复杂问题按时间、空间或任务阶段拆分为相互关联的子问题，确保每个子问题可独立求解。 2. 记忆化存储：用表格（或数组）记录已求解的子问题结果，后续需用时直接查询，避免重复计算。 3. 递推求解：从最简单的子问题（边界条件）开始，逐步推导至原问题，核心是建立子问题间的递推关系式（如背包问题中的价值递推公式）。  五、典型实例（管科常用） • 整数背包问题：资源有限（如预算、运力）下，选择最优物品 / 项目组合以最大化价值（管理科学中资源分配的经典模型）。 • 多阶段生产计划：按生产周期拆分问题，确定各阶段产量，平衡生产成本与库存成本。 • 路径优化问题：多节点物流网络中，寻找成本最低或效率最高的运输路径。"
+  },
+  {
+    "file_name": "报童模型.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\报童模型.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "报童模型（Newsvendor Model） 定义：单周期随机需求下的库存订货优化模型，核心是平衡缺货成本（机会损失）与滞销成本（库存积压损失），确定最优订货量。适用条件：短周期、一次性订货产品（如节日商品、生鲜）；需求随机且概率分布已知；存在明确的缺货成本和滞销成本；无后续补货机会。假设说明：需求为随机变量，分布参数可通过历史数据估算；订货成本固定，库存无持有成本（单周期特性）；商品无残值或残值固定；订货量与实际需求的差异仅产生缺货或滞销成本。实际用到的维基百科出处：中文维基百科 “报童问题” 条目（https://zh.wikipedia.org/zh-cn/报童问题）；英文维基百科 “Newsvendor model” 条目（https://en.wikipedia.org/wiki/Newsvendor_model）实际用到的学科专业百科出处：《运筹学百科全书》（Encyclopedia of Operations Research and Management Science）“Newsvendor Problem” 章节，John Wiley & Sons 出版，编者 Saul I. Gass、Michael C. Fu"
+  },
+  {
+    "file_name": "贝叶斯网络.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\贝叶斯网络.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "贝叶斯网络（Bayesian Network） 定义：表示变量间概率依赖关系的有向无环图模型，通过条件概率表量化节点关联程度，核心是基于先验概率和新证据推导后验概率，实现不确定性推理。适用条件：存在不确定性的决策问题（如风险评估、需求预测）；变量间存在明确的依赖 / 因果关系；可获取先验概率（历史数据或专家经验）。假设说明：满足条件独立性假设（给定父节点，子节点与非后代节点独立）；变量概率分布已知或可估算；网络结构为有向无环图，无循环依赖。实际用到的维基百科出处：中文维基百科 “贝叶斯网络” 条目（https://zh.wikipedia.org/zh-cn/贝叶斯网络）；英文维基百科 “Bayesian network” 条目（https://en.wikipedia.org/wiki/Bayesian_network）实际用到的学科专业百科出处：《人工智能与管理科学百科》（Encyclopedia of Artificial Intelligence and Management Science）“Bayesian Networks in Decision Making” 章节，IGI Global 出版，编者 Mehdi Khosrow-Pour"
+  },
+  {
+    "file_name": "博弈论.txt",
+    "file_path": "D:\\大一上\\AI教育\\管理科学与工程数据库\\学科基础数据\\经典理论与模型\\博弈论.txt",
+    "file_type": "txt",
+    "encoding": "utf-8",
+    "total_lines": 1,
+    "content": "博弈论（管科常用分支）（Game Theory） 定义：研究多方互动场景下策略选择的方法论，核心是分析参与者在相互制约、影响下，如何选择最优策略以实现自身收益最大化，管科常用其分析供应链博弈、市场竞争等场景。适用条件：存在两个及以上决策参与者（博弈方）；参与者策略相互影响、制约；每个参与者有明确的收益函数且追求收益最大化。假设说明：参与者为理性人，以自身收益最大化为目标；所有参与者的策略空间已知；收益由自身策略与其他参与者策略共同决定；完全信息博弈中，参与者信息对称。实际用到的维基百科出处：中文维基百科 “博弈论” 条目（https://zh.wikipedia.org/zh-cn/博弈论）；英文维基百科 “Game theory” 条目（https://en.wikipedia.org/wiki/Game_theory）实际用到的学科专业百科出处：《博弈论与管理决策百科全书》（Encyclopedia of Game Theory and Management Decision Making）“Game Theory in Operations Management” 章节，Edward Elgar Publishing 出版，编者 Hesham H. Ali"
+  }
+]

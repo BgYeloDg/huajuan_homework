@@ -1,0 +1,64 @@
+[
+  {
+    "point_id": "kp001",
+    "name": "导数的定义与几何意义",
+    "subject": "数学",
+    "chapter": "第三章 导数",
+    "textbook_location": "高等数学（上册）P120-135",
+    "courseware_location": "微积分课件第5讲",
+    "related_questions": [
+      "q1",
+      "q3"
+    ]
+  },
+  {
+    "point_id": "kp002",
+    "name": "定积分的计算",
+    "subject": "数学",
+    "chapter": "第五章 定积分",
+    "textbook_location": "高等数学（上册）P200-220",
+    "courseware_location": "微积分课件第8讲",
+    "related_questions": [
+      "q2",
+      "q5"
+    ]
+  },
+  {
+    "point_id": "kp003",
+    "name": "法拉第电磁感应定律",
+    "subject": "物理",
+    "chapter": "第十四章 电磁感应",
+    "textbook_location": "物理（选修3-2）P15-25",
+    "courseware_location": "电磁感应课件第2讲",
+    "related_questions": [
+      "q1",
+      "q2"
+    ]
+  },
+  {
+    "point_id": "kp004",
+    "name": "楞次定律",
+    "subject": "物理",
+    "chapter": "第十四章 电磁感应",
+    "textbook_location": "物理（选修3-2）P26-35",
+    "courseware_location": "电磁感应课件第3讲",
+    "related_questions": [
+      "q3",
+      "q4",
+      "q5"
+    ]
+  },
+  {
+    "point_id": "kp005",
+    "name": "定语从句",
+    "subject": "英语",
+    "chapter": "定语从句专项",
+    "textbook_location": "高中英语语法大全P180-195",
+    "courseware_location": "语法课件第12讲",
+    "related_questions": [
+      "q1",
+      "q2",
+      "q3"
+    ]
+  }
+]

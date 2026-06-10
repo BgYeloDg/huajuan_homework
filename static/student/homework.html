@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>花卷智批 - 我的作业</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-50: #e8eaf6;
+            --primary-100: #c5cae9;
+            --primary-200: #9fa8da;
+            --primary-300: #7986cb;
+            --primary-400: #5c6bc0;
+            --primary-500: #3f51b5;
+            --primary-600: #3949ab;
+            --primary-700: #303f9f;
+            --primary-800: #283593;
+            --primary-900: #1a237e;
+            --accent-50: #e8f5e9;
+            --accent-100: #c8e6c9;
+            --accent-200: #a5d6a7;
+            --accent-300: #81c784;
+            --accent-400: #66bb6a;
+            --accent-500: #4caf50;
+            --accent-600: #43a047;
+            --accent-700: #388e3c;
+            --accent-800: #2e7d32;
+            --accent-900: #1b5e20;
+            --gray-50: #fafafa;
+            --gray-100: #f5f5f5;
+            --gray-200: #eeeeee;
+            --gray-300: #e0e0e0;
+            --gray-400: #bdbdbd;
+            --gray-500: #9e9e9e;
+            --gray-600: #757575;
+            --gray-700: #616161;
+            --gray-800: #424242;
+            --gray-900: #212121;
+            --success: #4caf50;
+            --warning: #ff9800;
+            --danger: #f44336;
+            --info: #2196f3;
+            --sidebar-width: 240px;
+            --topbar-height: 60px;
+            --content-padding: 24px;
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --radius-xl: 20px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+            --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+            --transition-fast: 0.15s ease;
+            --transition-normal: 0.3s ease;
+            --bg-sidebar: linear-gradient(180deg, #1b5e20 0%, #2e7d32 50%, #388e3c 100%);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { font-size: 14px; }
+        body { 
+            font-family: 'Noto Sans SC', sans-serif; 
+            background: linear-gradient(135deg, #4caf50 0%, #2e7d32 50%, #1b5e20 100%); 
+            background-attachment: fixed;
+            color: var(--gray-800);
+            line-height: 1.6;
+            overflow: hidden;
+            height: 100vh;
+        }
+        .app-layout { display: flex; height: 100vh; overflow: hidden; }
+        .sidebar { 
+            width: var(--sidebar-width); 
+            min-width: var(--sidebar-width); 
+            background: var(--bg-sidebar); 
+            display: flex; 
+            flex-direction: column; 
+            z-index: 100; 
+        }
+        .sidebar::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--primary-400), var(--primary-600), var(--accent-400)); }
+        .sidebar-header { padding: 20px 20px 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .sidebar-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+        .sidebar-logo .logo-icon { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #fff, #e8f5e9); display: flex; align-items: center; justify-content: center; font-size: 20px; color: var(--accent-600); }
+        .sidebar-logo .logo-text { color: #fff; font-size: 18px; font-weight: 700; letter-spacing: 1px; }
+        .sidebar-logo .logo-sub { color: rgba(255,255,255,0.6); font-size: 10px; font-weight: 300; display: block; margin-top: 2px; }
+        .sidebar-nav { flex: 1; padding: 12px 10px; overflow-y: auto; }
+        .nav-item { 
+            display: flex; 
+            align-items: center; 
+            gap: 10px; 
+            padding: 10px 14px; 
+            border-radius: var(--radius-sm); 
+            color: rgba(255,255,255,0.75); 
+            font-size: 13px; 
+            font-weight: 400; 
+            transition: all 0.15s ease; 
+            margin-bottom: 2px; 
+            position: relative; 
+            cursor: pointer; 
+        }
+        .nav-section-title { padding: 8px 14px 4px; font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.35); text-transform: uppercase; letter-spacing: 1px; }
+        .nav-item::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: transparent; border-radius: 0 3px 3px 0; }
+        .nav-item:hover { background: rgba(255,255,255,0.08); color: #fff; }
+        .nav-item.active { background: rgba(255,255,255,0.12); color: #fff; font-weight: 500; }
+        .nav-item.active::before { background: var(--accent-400); }
+        .nav-item .nav-icon { width: 20px; text-align: center; font-size: 16px; }
+        .nav-item .nav-badge { margin-left: auto; background: var(--danger); color: #fff; font-size: 10px; padding: 2px 7px; border-radius: 10px; font-weight: 600; }
+        .sidebar-footer { padding: 14px 16px; border-top: 1px solid rgba(255,255,255,0.1); }
+        .user-info { display: flex; align-items: center; gap: 10px; }
+        .user-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-300), var(--primary-400)); display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 600; font-size: 14px; }
+        .user-details { flex: 1; }
+        .user-name { color: #fff; font-size: 13px; font-weight: 500; }
+        .user-role { color: rgba(255,255,255,0.5); font-size: 11px; }
+        .main-area { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+        .topbar { height: var(--topbar-height); background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(0, 0, 0, 0.06); display: flex; align-items: center; padding: 0 var(--content-padding); gap: 16px; }
+        .topbar::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--accent-400), var(--accent-600), var(--primary-400)); }
+        .topbar-left { flex: 1; }
+        .breadcrumb { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--gray-500); }
+        .breadcrumb .current { color: var(--gray-800); font-weight: 500; }
+        .breadcrumb .separator { color: var(--gray-400); }
+        .topbar-right { display: flex; align-items: center; gap: 8px; }
+        .topbar-search { display: flex; align-items: center; background: var(--gray-100); border-radius: var(--radius-sm); padding: 0 12px; height: 34px; gap: 8px; min-width: 200px; }
+        .topbar-search input { border: none; background: transparent; outline: none; font-size: 13px; color: var(--gray-800); width: 100%; }
+        .btn { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 6px; 
+            padding: 8px 16px; 
+            border-radius: var(--radius-sm); 
+            font-size: 13px; 
+            font-weight: 500; 
+            transition: all var(--transition-fast); 
+            border: none; 
+            cursor: pointer; 
+            font-family: inherit;
+        }
+        .btn-sm { padding: 5px 12px; font-size: 12px; }
+        .btn-primary { background: var(--accent-500); color: #fff; }
+        .btn-primary:hover { background: var(--accent-600); box-shadow: 0 2px 8px rgba(76,175,80,0.35); }
+        .btn-outline { border: 1px solid var(--gray-300); color: var(--gray-600); background: #fff; }
+        .btn-outline:hover { border-color: var(--accent-300); color: var(--accent-700); }
+        .content-area { flex: 1; overflow-y: auto; padding: var(--content-padding); background: linear-gradient(180deg, #e8f5e9 0%, #f1fff4 50%, #e3f2e7 100%); }
+        .content-area::-webkit-scrollbar { width: 6px; }
+        .content-area::-webkit-scrollbar-track { background: transparent; }
+        .content-area::-webkit-scrollbar-thumb { background: var(--gray-300); border-radius: 3px; }
+        .page-header { margin-bottom: 24px; display: flex; align-items: flex-start; justify-content: space-between; }
+        .page-header-left { flex: 1; }
+        .page-title { font-size: 22px; font-weight: 700; color: var(--gray-900); margin-bottom: 4px; }
+        .page-desc { font-size: 13px; color: var(--gray-500); }
+        .page-actions { display: flex; gap: 8px; }
+        .card { 
+            background: rgba(255, 255, 255, 0.75); 
+            backdrop-filter: blur(12px); 
+            border-radius: var(--radius-md); 
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08); 
+            border: 1px solid rgba(255, 255, 255, 0.5); 
+            overflow: hidden; 
+        }
+        .card-header { padding: 16px 20px; border-bottom: 1px solid var(--gray-100); }
+        .card-title { font-size: 15px; font-weight: 600; color: var(--gray-800); }
+        .card-body { padding: 20px; }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 12px; font-size: 11px; font-weight: 600; }
+        .badge-success { background: var(--accent-50); color: var(--accent-700); }
+        .badge-warning { background: #fff3e0; color: #e65100; }
+        .badge-danger { background: #ffebee; color: #c62828; }
+        .badge-info { background: #e3f2fd; color: #1565c0; }
+        .form-group { margin-bottom: 16px; }
+        .form-label { display: block; font-size: 13px; font-weight: 500; color: var(--gray-700); margin-bottom: 6px; }
+        .form-input, .form-select, .form-textarea { width: 100%; padding: 9px 12px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm); font-size: 13px; color: var(--gray-800); }
+        .form-input:focus, .form-select:focus, .form-textarea:focus { outline: none; border-color: var(--primary-400); box-shadow: 0 0 0 3px rgba(63,81,181,0.1); }
+        .form-textarea { resize: vertical; min-height: 80px; }
+        .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 1000; display: none; align-items: center; justify-content: center; padding: 20px 0; overflow-y: auto; }
+        .modal-overlay.show { display: flex; }
+        .modal { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(20px); border-radius: var(--radius-lg); width: 90%; max-width: 600px; max-height: calc(100vh - 40px); box-shadow: 0 12px 48px rgba(0,0,0,0.15); border: 1px solid rgba(255, 255, 255, 0.6); display: flex; flex-direction: column; margin: auto; }
+        .modal-header { padding: 20px 24px 16px; border-bottom: 1px solid var(--gray-100); display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
+        .modal-title { font-size: 17px; font-weight: 600; color: var(--gray-900); }
+        .modal-close { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gray-500); font-size: 18px; cursor: pointer; }
+        .modal-close:hover { background: var(--gray-100); color: var(--gray-800); }
+        .modal-body { padding: 20px 24px; overflow-y: auto; flex: 1 1 auto; min-height: 0; }
+        .modal-footer { padding: 16px 24px; border-top: 1px solid var(--gray-100); display: flex; justify-content: flex-end; gap: 8px; flex-shrink: 0; }
+        .flex { display: flex; }
+        .gap-8 { gap: 8px; }
+        .flex-1 { flex: 1; }
+        .mb-16 { margin-bottom: 16px; }
+        .mt-16 { margin-top: 16px; }
+        .empty-state { text-align: center; padding: 32px 20px; color: var(--gray-400); }
+        .empty-state .empty-icon { font-size: 40px; margin-bottom: 12px; }
+        .empty-state .empty-text { font-size: 13px; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-in { animation: fadeInUp 0.4s ease forwards; }
+        .alert { padding: 14px 18px; border-radius: 8px; border-left: 4px solid; margin-bottom: 12px; font-size: 13px; display: flex; align-items: flex-start; gap: 10px; }
+        .alert-info { background: #e3f2fd; border-color: var(--info); color: #0d47a1; }
+        .alert-warning { background: #fff8e1; border-color: var(--warning); color: #e65100; }
+        .alert-icon { font-size: 18px; flex-shrink: 0; }
+
+        @keyframes slideInRight {
+            from { transform: translateX(120%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <div class="logo-icon">&#x1F9E0;</div>
+                    <div>
+                        <div class="logo-text">花卷智批</div>
+                        <div class="logo-sub">学生端</div>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section-title">主菜单</div>
+                <div class="nav-item" onclick="location.href='/student_overview'">
+                    <span class="nav-icon">&#x1F3E0;</span><span>学习概览</span>
+                </div>
+                <div class="nav-item active">
+                    <span class="nav-icon">&#x1F4DD;</span><span>我的作业</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_result'">
+                    <span class="nav-icon">&#x2705;</span><span>批改结果</span>
+                </div>
+                <div class="nav-section-title">学习工具</div>
+                <div class="nav-item" onclick="location.href='/student_analysis'">
+                    <span class="nav-icon">&#x1F4CC;</span><span>学习分析</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_knowledge'">
+                    <span class="nav-icon">&#x1F4DA;</span><span>知识库</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_wrongbook'">
+                    <span class="nav-icon">&#x1F4DC;</span><span>错题本</span>
+                </div>
+                <div class="nav-item" onclick="location.href='/student_collections'">
+                    <span class="nav-icon">&#x2B50;</span><span>知识点收藏</span>
+                </div>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar" id="user-avatar">张</div>
+                    <div class="user-details">
+                        <div class="user-name" id="student-name">张三</div>
+                        <div class="user-role">管理科学 2301班</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-area">
+            <div class="topbar">
+                <div class="topbar-left">
+                    <div class="breadcrumb">
+                        <span>学生端</span>
+                        <span class="separator">/</span>
+                        <span class="current">我的作业</span>
+                    </div>
+                </div>
+                <div class="topbar-right">
+                    <div class="topbar-search">
+                        <span>&#x1F50D;</span>
+                        <input type="text" placeholder="搜索作业..." onkeyup="handleSearch(event)">
+                    </div>
+                    <button class="btn btn-outline" onclick="logout()">
+                        <span>&#x27AA;</span>退出
+                    </button>
+                </div>
+            </div>
+
+            <div class="content-area">
+                <div class="page-header">
+                    <div class="page-header-left">
+                        <h1 class="page-title">&#x1F4DD; 我的作业</h1>
+                        <p class="page-desc">查看和提交作业</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-outline btn-sm" onclick="location.reload()">
+                            <span>&#x1F504;</span><span>刷新</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="flex gap-8 mb-16">
+                    <button class="btn btn-primary" onclick="filterHomework('all', this)">全部</button>
+                    <button class="btn btn-outline" onclick="filterHomework('pending', this)">待提交</button>
+                    <button class="btn btn-outline" onclick="filterHomework('submitted', this)">已提交</button>
+                    <button class="btn btn-outline" onclick="filterHomework('graded', this)">已批改</button>
+                </div>
+
+                <div class="grid-2" id="homework-list"></div>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal-overlay" id="submit-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <span class="modal-title" id="hw-title">作业标题</span>
+                <span class="modal-close" onclick="closeSubmitModal()">&#x2715;</span>
+            </div>
+            <div class="modal-body">
+                <div style="color: var(--gray-500); font-size: 13px; margin-bottom: 12px;" id="hw-subject">科目</div>
+                <!-- 作业文档内容 -->
+                <div id="hw-file-content-section" style="display:none; margin-bottom: 16px; background: #f5f7ff; border-radius: var(--radius-md); padding: 16px; border: 1px solid #e0e4f0;">
+                    <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+                        <span style="font-size:16px;">&#x1F4D6;</span>
+                        <span style="font-size:13px;font-weight:600;color:var(--gray-700);">作业文档内容</span>
+                        <button class="btn btn-sm btn-outline" style="margin-left:auto;font-size:11px;padding:2px 8px;" onclick="toggleFileContent()">展开/收起</button>
+                    </div>
+                    <pre id="hw-file-content" style="font-size:12px;color:var(--gray-600);white-space:pre-wrap;word-break:break-word;max-height:300px;overflow-y:auto;display:none;margin:0;line-height:1.8;"></pre>
+                </div>
+                <!-- 提交方式切换 -->
+                <div class="flex gap-8 mb-16" style="border-bottom:2px solid var(--gray-200);padding-bottom:12px;">
+                    <button class="btn btn-primary btn-sm" id="tab-online" onclick="switchSubmitMode('online')">在线作答</button>
+                    <button class="btn btn-outline btn-sm" id="tab-file" onclick="switchSubmitMode('file')">上传文件</button>
+                    <button class="btn btn-outline btn-sm" id="tab-image" onclick="switchSubmitMode('image')">上传图片</button>
+                </div>
+                <!-- 在线作答区 -->
+                <div id="online-answer-section">
+                    <div class="mb-6">
+                        <h4 style="font-size: 15px; font-weight: 600; color: var(--gray-800); margin-bottom: 16px;">题目列表</h4>
+                        <div id="questions-container" class="space-y-4"></div>
+                    </div>
+                </div>
+                <!-- 文件上传区 -->
+                <div id="file-upload-section" style="display:none;">
+                    <div id="file-drop-zone" style="border:2px dashed var(--gray-300);border-radius:var(--radius-md);padding:32px;text-align:center;cursor:pointer;transition:all 0.2s ease;"
+                        onclick="document.getElementById('file-input').click()"
+                        ondragover="event.preventDefault();this.style.borderColor='var(--accent-500)';this.style.background='var(--accent-50)';"
+                        ondragleave="this.style.borderColor='var(--gray-300)';this.style.background='transparent';"
+                        ondrop="handleFileDrop(event)">
+                        <div style="font-size:36px;margin-bottom:8px;">&#x1F4C4;</div>
+                        <div style="font-size:14px;font-weight:500;color:var(--gray-700);">点击选择文件或拖拽文件到这里</div>
+                        <div style="font-size:12px;color:var(--gray-500);margin-top:4px;">支持 PDF、DOCX、TXT、JPG、PNG 格式</div>
+                        <input type="file" id="file-input" style="display:none;" accept=".pdf,.docx,.txt,.jpg,.jpeg,.png" onchange="handleFileSelect(event)">
+                    </div>
+                    <div id="selected-file-info" style="display:none;margin-top:12px;padding:10px 14px;background:var(--accent-50);border-radius:8px;display:flex;align-items:center;gap:10px;">
+                        <span style="font-size:20px;">&#x1F4CE;</span>
+                        <div style="flex:1;">
+                            <div style="font-size:13px;font-weight:600;color:var(--gray-800);" id="selected-file-name"></div>
+                            <div style="font-size:11px;color:var(--gray-500);" id="selected-file-size"></div>
+                        </div>
+                        <button class="btn btn-sm btn-outline" onclick="clearSelectedFile()" style="color:var(--danger);">&#x2715;</button>
+                    </div>
+                    <div style="margin-top:12px;padding:12px;background:#e3f2fd;border-radius:8px;font-size:12px;color:var(--info);">
+                        <strong>&#x26A0;</strong> 提交后将使用 AI 解析文档内容，教师可在批改中心查看
+                    </div>
+                </div>
+                <!-- 图片上传区 -->
+                <div id="image-upload-section" style="display:none;">
+                    <div id="image-drop-zone" style="border:2px dashed var(--gray-300);border-radius:var(--radius-md);padding:32px;text-align:center;cursor:pointer;transition:all 0.2s ease;"
+                        onclick="document.getElementById('image-input').click()"
+                        ondragover="event.preventDefault();this.style.borderColor='var(--accent-500)';this.style.background='var(--accent-50)';"
+                        ondragleave="this.style.borderColor='var(--gray-300)';this.style.background='transparent';"
+                        ondrop="handleImageDrop(event)">
+                        <div style="font-size:36px;margin-bottom:8px;">&#x1F5BC;</div>
+                        <div style="font-size:14px;font-weight:500;color:var(--gray-700);">点击选择图片或拖拽图片到这里</div>
+                        <div style="font-size:12px;color:var(--gray-500);margin-top:4px;">支持 JPG、PNG、BMP、WEBP 格式，自动 OCR 识别文字内容</div>
+                        <input type="file" id="image-input" style="display:none;" accept=".jpg,.jpeg,.png,.bmp,.webp" onchange="handleImageSelect(event)">
+                    </div>
+                    <div id="selected-image-info" style="display:none;margin-top:12px;padding:10px 14px;background:#e8f5e9;border-radius:8px;display:flex;align-items:center;gap:10px;">
+                        <span style="font-size:20px;">&#x1F5BC;</span>
+                        <div style="flex:1;">
+                            <div style="font-size:13px;font-weight:600;color:var(--gray-800);" id="selected-image-name"></div>
+                            <div style="font-size:11px;color:var(--gray-500);" id="selected-image-size"></div>
+                        </div>
+                        <button class="btn btn-sm btn-outline" onclick="clearSelectedImage()" style="color:var(--danger);">&#x2715;</button>
+                    </div>
+                    <div id="image-ocr-status" style="display:none;margin-top:8px;"></div>
+                    <div style="margin-top:12px;padding:12px;background:#fff3e0;border-radius:8px;font-size:12px;color:#e65100;">
+                        <strong>&#x1F50D;</strong> 图片提交后将自动进行 OCR 文字识别，识别结果会随作业一起提交给教师
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="btn-save-draft" onclick="saveDraft()">保存草稿</button>
+                <button class="btn btn-primary" id="btn-submit" onclick="submitHomeworkWrapper()">提交作业</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = window.location.origin;
+        let homeworks = [];
+        let currentHomework = null;
+        let currentUser = null;
+        let submitMode = 'online';  // 'online' | 'file' | 'image'
+        let selectedFile = null;
+        let selectedImage = null;
+
+        async function fetchData(url, token) {
+            try {
+                const response = await fetch(`${API_BASE}${url}`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (!response.ok) throw new Error('Network error');
+                return await response.json();
+            } catch (e) {
+                console.error('Fetch error:', e);
+                return null;
+            }
+        }
+
+        async function loadHomeworks() {
+            const token = localStorage.getItem('token');
+            if (!token) {
+                window.location.href = '/';
+                return;
+            }
+
+            const userData = await fetchData('/api/user/me', token);
+            if (userData) {
+                currentUser = userData;
+                document.getElementById('student-name').textContent = userData.username;
+                document.getElementById('user-avatar').textContent = userData.username.charAt(0);
+                
+                // 如果 token 中缺少 class_name，自动重新登录以获取新 token
+                if (!userData.class_name && userData.user_id) {
+                    console.log('Token缺少class_name，尝试自动重新登录...');
+                    const savedUsername = localStorage.getItem('username');
+                    const savedPassword = localStorage.getItem('password');
+                    if (savedUsername && savedPassword) {
+                        try {
+                            const loginRes = await fetch(`${API_BASE}/api/auth/login`, {
+                                method: 'POST',
+                                headers: {'Content-Type': 'application/json'},
+                                body: JSON.stringify({username: savedUsername, password: savedPassword})
+                            });
+                            if (loginRes.ok) {
+                                const loginData = await loginRes.json();
+                                if (loginData.token) {
+                                    localStorage.setItem('token', loginData.token);
+                                    console.log('Token已更新，class_name:', loginData.class_name);
+                                }
+                            }
+                        } catch(e) {
+                            console.error('自动重新登录失败:', e);
+                        }
+                    }
+                }
+            }
+
+            const result = await fetchData('/api/homeworks', token);
+            if (result && result.success) {
+                homeworks = result.data;
+                console.log(`加载了 ${homeworks.length} 个作业，含 class_id 的: ${homeworks.filter(h => h.class_id).length}`);
+                renderHomeworks(homeworks);
+            } else {
+                console.error('获取作业失败:', result);
+            }
+        }
+
+        function getAiModeLabel(aiMode) {
+            const map = {
+                'auto_full': { text: '🤖 全自动批改', class: 'badge-info' },
+                'semi_auto': { text: '🔍 半自动批改', class: 'badge-warning' },
+                'assist_only': { text: '💬 AI辅助', class: 'badge-success' }
+            };
+            return map[aiMode] || { text: '🔍 半自动批改', class: 'badge-warning' };
+        }
+
+        function getAiModeTooltip(aiMode) {
+            const map = {
+                'auto_full': 'AI独立完成全部评分和评语，提交后自动批改',
+                'semi_auto': 'AI预批改 + 教师复核确认，兼顾效率与质量',
+                'assist_only': '教师人工批改，AI提供实时建议和参考'
+            };
+            return map[aiMode] || map['semi_auto'];
+        }
+
+        function renderHomeworks(data) {
+            const container = document.getElementById('homework-list');
+            if (!data || data.length === 0) {
+                container.innerHTML = '<div class="col-span-2 text-center text-slate-400 py-16">暂无作业</div>';
+                return;
+            }
+
+            container.innerHTML = data.map(hw => {
+                const deadline = new Date(hw.deadline);
+                const now = new Date();
+                const isUrgent = deadline < now && hw.status === 'active';
+                const aiMode = getAiModeLabel(hw.ai_mode);
+                const className = hw.class_name || hw.class_id || '全校';
+
+                // 学生个人提交状态
+                const myStatus = hw.my_status || 'pending';
+                let statusBadge = '';
+                if (myStatus === 'graded') {
+                    statusBadge = `<span class="badge badge-success">&#x2705; 已批改 ${hw.my_score ? '(' + hw.my_score + '分)' : ''}</span>`;
+                } else if (myStatus === 'submitted') {
+                    statusBadge = `<span class="badge badge-warning">&#x23F3; 已提交</span>`;
+                } else {
+                    statusBadge = `<span class="badge badge-danger">&#x1F4DD; 待提交</span>`;
+                }
+
+                const hasFile = hw.file_path && hw.file_path.length > 0;
+                const downloadBtn = hasFile ? `
+                    <button class="btn btn-sm btn-outline" style="font-size:12px;padding:4px 10px;" onclick="event.stopPropagation();downloadHomeworkFile('${hw.homework_id}')">
+                        &#x2B07; 下载题目文件
+                    </button>
+                ` : '';
+
+                return `
+                    <div class="card card-body" style="cursor:pointer;" onclick="openSubmitModal('${hw.homework_id}', '${myStatus}')">
+                        <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:12px;">
+                            <div style="flex:1;">
+                                <h3 style="font-size:15px;font-weight:600;color:var(--gray-800);margin-bottom:8px;">${hw.title}</h3>
+                                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                                    ${statusBadge}
+                                    <span class="badge ${isUrgent ? 'badge-danger' : hw.status === 'active' ? 'badge-success' : 'badge-info'}">
+                                        ${isUrgent ? '已逾期' : hw.status === 'active' ? '进行中' : '已截止'}
+                                    </span>
+                                    <span class="badge ${aiMode.class}" title="${getAiModeTooltip(hw.ai_mode)}" style="cursor:help;">
+                                        ${aiMode.text}
+                                    </span>
+                                    <span class="badge" style="background: var(--gray-100); color: var(--gray-600);">
+                                        🏫 ${className}
+                                    </span>
+                                </div>
+                            </div>
+                            <div style="text-align:right;">
+                                <div style="font-size:24px;font-weight:700;color:var(--accent-600);">${hw.max_score}</div>
+                                <div style="font-size:11px;color:var(--gray-500);">满分</div>
+                            </div>
+                        </div>
+                        <p style="font-size:13px;color:var(--gray-600);margin-bottom:12px;">${hw.description || '暂无描述'}</p>
+                        <div style="display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:8px;flex-wrap:wrap;">
+                            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+                                <span style="color:var(--gray-500);">&#x1F4C5; ${hw.deadline}</span>
+                                <span style="color:var(--gray-500);">&#x2753; ${hw.question_count} 题</span>
+                                <span style="color:var(--gray-500);">&#x1F4DD; ${hw.submission_count || 0} 人提交</span>
+                            </div>
+                            <div style="display:flex;gap:8px;align-items:center;">
+                                ${downloadBtn}
+                                <button class="btn btn-sm btn-primary" style="font-size:12px;padding:4px 12px;" onclick="event.stopPropagation();openSubmitModal('${hw.homework_id}', '${myStatus}')">
+                                    ${myStatus === 'pending' ? '开始作答' : myStatus === 'submitted' ? '查看' : '查看结果'}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function filterHomework(status, btnEl) {
+            // 更新按钮样式
+            document.querySelectorAll('.page-actions, .flex.gap-8.mb-16 .btn').forEach(b => {
+                b.className = 'btn btn-outline';
+            });
+            if (btnEl) btnEl.className = 'btn btn-primary';
+
+            let filtered = homeworks;
+            if (status === 'pending') {
+                filtered = homeworks.filter(hw => (hw.my_status || 'pending') === 'pending');
+            } else if (status === 'submitted') {
+                filtered = homeworks.filter(hw => hw.my_status === 'submitted');
+            } else if (status === 'graded') {
+                filtered = homeworks.filter(hw => hw.my_status === 'graded');
+            }
+            renderHomeworks(filtered);
+        }
+
+        async function openSubmitModal(homeworkId, myStatus) {
+            // 如果已提交或已批改，跳转到结果页面
+            if (myStatus === 'graded') {
+                window.location.href = `/student_result?homework_id=${homeworkId}`;
+                return;
+            }
+            if (myStatus === 'submitted') {
+                if (confirm('你已经提交了这份作业，是否查看批改结果？')) {
+                    window.location.href = `/student_result?homework_id=${homeworkId}`;
+                    return;
+                }
+                // 继续打开（允许重新查看题目）
+            }
+
+            const token = localStorage.getItem('token');
+            const result = await fetchData(`/api/homeworks/${homeworkId}`, token);
+
+            if (result && result.success) {
+                currentHomework = result.data;
+                document.getElementById('hw-title').textContent = currentHomework.title;
+                document.getElementById('hw-subject').textContent = currentHomework.subject;
+
+                // 显示作业文档内容
+                const fileContent = currentHomework.file_content;
+                if (fileContent && fileContent.length > 0) {
+                    document.getElementById('hw-file-content-section').style.display = 'block';
+                    document.getElementById('hw-file-content').textContent = fileContent;
+                } else {
+                    document.getElementById('hw-file-content-section').style.display = 'none';
+                }
+
+                // === 关键修复: 题目为空时显示提示 + 提供"重新解析"按钮 ===
+                const hasFile = currentHomework.file_path && currentHomework.file_path.length > 0;
+                const hasQuestions = currentHomework.questions && currentHomework.questions.length > 0;
+
+                if (!hasQuestions) {
+                    // 移除可能遗留的提示框
+                    const oldNotice = document.getElementById('no-questions-notice');
+                    if (oldNotice) oldNotice.remove();
+
+                    const noticeHtml = `
+                        <div id="no-questions-notice" style="margin-bottom:16px;padding:16px;background:#fff3cd;border:1px solid #ffe69c;border-radius:8px;">
+                            <div style="display:flex;align-items:flex-start;gap:10px;">
+                                <span style="font-size:24px;">&#x26A0;&#xFE0F;</span>
+                                <div style="flex:1;">
+                                    <div style="font-size:14px;font-weight:600;color:#856404;margin-bottom:6px;">题目尚未自动解析</div>
+                                    <div style="font-size:12px;color:#856404;line-height:1.6;">
+                                        本作业${hasFile ? '已上传' : '未上传'}题目文件，但系统未自动识别出题目。${hasFile ? '您可以点击下方"重新解析题目"让系统重新识别，或下载原文件离线作答后以文件/图片形式上传。' : '请上传文件或图片形式的答卷。'}
+                                    </div>
+                                    <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+                                        ${hasFile ? `<button class="btn btn-sm btn-primary" id="parse-btn-${homeworkId}" onclick="triggerParseQuestions('${homeworkId}')">&#x1F504; 重新解析题目</button>` : ''}
+                                        ${hasFile ? `<button class="btn btn-sm btn-outline" onclick="downloadHomeworkFile('${homeworkId}')">&#x2B07; 下载题目文件</button>` : ''}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    const onlineSection = document.getElementById('online-answer-section');
+                    onlineSection.insertAdjacentHTML('afterbegin', noticeHtml);
+                }
+
+                renderQuestions(currentHomework.questions || []);
+
+                // 题目为空时自动切换到"上传文件"模式（推荐作答方式）
+                if (!hasQuestions && hasFile) {
+                    switchSubmitMode('file');
+                } else {
+                    switchSubmitMode('online');
+                }
+                clearSelectedFile();
+                clearSelectedImage();
+                document.getElementById('submit-modal').classList.add('show');
+            }
+        }
+
+        function renderQuestions(questions) {
+            const container = document.getElementById('questions-container');
+            container.innerHTML = questions.map((q, index) => {
+                const optionsHtml = q.options ? q.options.map((opt, i) => `
+                    <label class="flex items-center gap-8 p-3 bg-gray-50 rounded-lg cursor-pointer">
+                        <input type="radio" name="question-${q.question_id}" value="${opt.split('.')[0]}" style="width: 18px; height: 18px;">
+                        <span style="font-size: 13px;">${opt}</span>
+                    </label>
+                `).join('') : '';
+                
+                const answerField = q.type === 'essay' || q.type === 'calculation' ? `
+                    <textarea class="form-textarea" id="answer-${q.question_id}" placeholder="请输入答案"></textarea>
+                ` : q.type === 'multiple' ? `
+                    <div class="space-y-8 mt-2">
+                        ${q.options.map((opt, i) => `
+                            <label class="flex items-center gap-8 p-3 bg-gray-50 rounded-lg cursor-pointer">
+                                <input type="checkbox" name="question-${q.question_id}" value="${opt.split('.')[0]}">
+                                <span style="font-size: 13px;">${opt}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                ` : optionsHtml;
+                
+                return `
+                    <div class="p-4 bg-gray-50 rounded-lg">
+                        <div class="flex items-center justify-between mb-2">
+                            <span style="font-size: 13px; font-weight: 500;">第${index + 1}题 (${q.score}分)</span>
+                            <span class="badge badge-info">${getQuestionType(q.type)}</span>
+                        </div>
+                        <p style="font-size: 13px; color: var(--gray-700); margin-bottom: 8px;">${q.content}</p>
+                        ${answerField}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function getQuestionType(type) {
+            const types = {
+                'single': '单选题',
+                'multiple': '多选题',
+                'essay': '简答题',
+                'calculation': '计算题'
+            };
+            return types[type] || type;
+        }
+
+        /**
+         * 下载作业关联文件（教师上传的题目文件）
+         */
+        function downloadHomeworkFile(homeworkId) {
+            const token = localStorage.getItem('token');
+            if (!token) {
+                alert('请先登录');
+                return;
+            }
+            // 使用 <a> 触发下载（FastAPI FileResponse 自动设置 Content-Disposition）
+            const a = document.createElement('a');
+            a.href = `${API_BASE}/api/homeworks/${homeworkId}/download-file?token=${token}`;
+            a.target = '_self';
+            a.download = '';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+        }
+
+        /**
+         * 触发后端对作业关联文件的题目解析（OCR + Parser）
+         * 用于修复"题目为空但有文件"的情况
+         */
+        async function triggerParseQuestions(homeworkId) {
+            const token = localStorage.getItem('token');
+            if (!token) {
+                alert('请先登录');
+                return;
+            }
+            const btn = document.getElementById('parse-btn-' + homeworkId);
+            if (btn) {
+                btn.disabled = true;
+                btn.textContent = '🔄 解析中...';
+            }
+            try {
+                const response = await fetch(`${API_BASE}/api/homeworks/${homeworkId}/parse-questions?token=${token}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                const data = await response.json();
+                if (data.success) {
+                    alert(`✅ 解析成功！共提取 ${data.question_count} 道题`);
+                    // 重新打开模态框
+                    closeSubmitModal();
+                    setTimeout(() => openSubmitModal(homeworkId, 'pending'), 300);
+                } else {
+                    alert('❌ 解析失败：' + (data.detail || '未知错误'));
+                    if (btn) {
+                        btn.disabled = false;
+                        btn.textContent = '🔄 重新解析题目';
+                    }
+                }
+            } catch (e) {
+                console.error(e);
+                alert('❌ 网络错误：' + e.message);
+                if (btn) {
+                    btn.disabled = false;
+                    btn.textContent = '🔄 重新解析题目';
+                }
+            }
+        }
+
+        function closeSubmitModal() {
+            document.getElementById('submit-modal').classList.remove('show');
+        }
+
+        function toggleFileContent() {
+            const el = document.getElementById('hw-file-content');
+            if (el) {
+                el.style.display = el.style.display === 'none' ? 'block' : 'none';
+            }
+        }
+
+        function switchSubmitMode(mode) {
+            submitMode = mode;
+            document.getElementById('tab-online').className = mode === 'online' ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm';
+            document.getElementById('tab-file').className = mode === 'file' ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm';
+            document.getElementById('tab-image').className = mode === 'image' ? 'btn btn-primary btn-sm' : 'btn btn-outline btn-sm';
+            document.getElementById('online-answer-section').style.display = mode === 'online' ? '' : 'none';
+            document.getElementById('file-upload-section').style.display = mode === 'file' ? '' : 'none';
+            document.getElementById('image-upload-section').style.display = mode === 'image' ? '' : 'none';
+            document.getElementById('btn-save-draft').style.display = mode === 'online' ? '' : 'none';
+            document.getElementById('btn-submit').textContent = mode === 'file' ? '上传文件提交' : mode === 'image' ? '上传图片提交' : '提交作业';
+        }
+
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const validTypes = ['.pdf', '.docx', '.txt', '.jpg', '.jpeg', '.png', '.heic'];
+                const ext = '.' + file.name.split('.').pop().toLowerCase();
+                if (!validTypes.includes(ext)) {
+                    alert('不支持的文件格式，请上传 PDF/DOCX/TXT/图片文件');
+                    return;
+                }
+                if (file.size > 50 * 1024 * 1024) {
+                    alert('文件大小不能超过50MB');
+                    return;
+                }
+                selectedFile = file;
+                updateFileInfo();
+            }
+        }
+
+        function handleFileDrop(event) {
+            event.preventDefault();
+            event.target.style.borderColor = 'var(--gray-300)';
+            event.target.style.background = 'transparent';
+            const file = event.dataTransfer.files[0];
+            if (file) {
+                document.getElementById('file-input').files = event.dataTransfer.files;
+                selectedFile = file;
+                updateFileInfo();
+            }
+        }
+
+        function updateFileInfo() {
+            if (selectedFile) {
+                document.getElementById('selected-file-info').style.display = 'flex';
+                document.getElementById('selected-file-name').textContent = selectedFile.name;
+                document.getElementById('selected-file-size').textContent = formatFileSize(selectedFile.size);
+            }
+        }
+
+        function clearSelectedFile() {
+            selectedFile = null;
+            document.getElementById('file-input').value = '';
+            document.getElementById('selected-file-info').style.display = 'none';
+        }
+
+        // ===== 图片上传处理 =====
+        function handleImageSelect(event) {
+            const file = event.target.files[0];
+            if (file) {
+                const validTypes = ['.jpg', '.jpeg', '.png', '.bmp', '.webp'];
+                const ext = '.' + file.name.split('.').pop().toLowerCase();
+                if (!validTypes.includes(ext)) {
+                    alert('不支持的文件格式，请上传 JPG/PNG/BMP/WEBP 图片');
+                    return;
+                }
+                if (file.size > 50 * 1024 * 1024) {
+                    alert('图片大小不能超过50MB');
+                    return;
+                }
+                selectedImage = file;
+                updateImageInfo();
+            }
+        }
+
+        function handleImageDrop(event) {
+            event.preventDefault();
+            event.target.style.borderColor = 'var(--gray-300)';
+            event.target.style.background = 'transparent';
+            const file = event.dataTransfer.files[0];
+            if (file) {
+                document.getElementById('image-input').files = event.dataTransfer.files;
+                selectedImage = file;
+                updateImageInfo();
+            }
+        }
+
+        function updateImageInfo() {
+            if (selectedImage) {
+                document.getElementById('selected-image-info').style.display = 'flex';
+                document.getElementById('selected-image-name').textContent = selectedImage.name;
+                document.getElementById('selected-image-size').textContent = formatFileSize(selectedImage.size);
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    document.getElementById('image-ocr-status').style.display = 'block';
+                    document.getElementById('image-ocr-status').innerHTML = '<div style="display:flex;align-items:center;gap:10px;padding:8px;background:#fff;border-radius:6px;"><img src="' + e.target.result + '" style="max-height:120px;border-radius:4px;object-fit:contain;"><span style="font-size:12px;color:var(--gray-500);">图片已选择，提交后将自动 OCR 识别文字</span></div>';
+                };
+                reader.readAsDataURL(selectedImage);
+            }
+        }
+
+        function clearSelectedImage() {
+            selectedImage = null;
+            document.getElementById('image-input').value = '';
+            document.getElementById('selected-image-info').style.display = 'none';
+            document.getElementById('image-ocr-status').style.display = 'none';
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+        }
+
+        function submitHomeworkWrapper() {
+            if (submitMode === 'file') {
+                submitFile();
+            } else if (submitMode === 'image') {
+                submitImage();
+            } else {
+                submitHomework();
+            }
+        }
+
+        /**
+         * 从任意错误响应中安全提取错误信息字符串
+         * 兼容以下后端返回格式:
+         *   - {"detail": "..."}              (FastAPI HTTPException)
+         *   - {"message": "..."}             (自定义返回)
+         *   - {"error": "..."}               (部分 Agent)
+         *   - {"success": false, "message": "..."}  (部分端点)
+         *   - 嵌套对象 / 数组 / 数字
+         * 修复之前 alert 显示 "[object Object]" 的问题
+         */
+        function extractErrorMessage(err, fallback = '未知错误') {
+            if (err == null) return fallback;
+            if (typeof err === 'string') return err || fallback;
+            // 尝试多种字段
+            const candidates = [err.detail, err.message, err.error, err.msg];
+            for (const c of candidates) {
+                if (typeof c === 'string' && c.trim()) return c;
+            }
+            // 兜底：JSON 序列化
+            try {
+                return JSON.stringify(err);
+            } catch (e) {
+                return fallback;
+            }
+        }
+
+        /**
+         * 统一的提交错误提示（避免 [object Object]）
+         */
+        function showSubmitError(context, err, response) {
+            let msg;
+            if (err && typeof err === 'object') {
+                msg = extractErrorMessage(err);
+            } else if (err) {
+                msg = String(err);
+            } else {
+                msg = '未知错误';
+            }
+            if (response && response.status) {
+                msg = `[HTTP ${response.status}] ${msg}`;
+            }
+            console.error(`[${context}]`, err);
+            alert('提交失败：' + msg);
+        }
+
+        async function submitFile() {
+            if (!currentHomework || !selectedFile) {
+                alert('请选择要上传的文件');
+                return;
+            }
+
+            const token = localStorage.getItem('token');
+            const formData = new FormData();
+            formData.append('homework_id', currentHomework.homework_id);
+            formData.append('file', selectedFile);
+
+            try {
+                const response = await fetch(`${API_BASE}/api/student/submit-file-agent`, {
+                    method: 'POST',
+                    headers: { 'Authorization': `Bearer ${token}` },
+                    body: formData
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    alert('文件提交成功！AI已自动解析文档内容，等待教师批改');
+                    closeSubmitModal();
+                    loadHomeworks();
+                } else {
+                    showSubmitError('submitFile', result, response);
+                }
+            } catch (e) {
+                console.error('File submit error:', e);
+                showSubmitError('submitFile', { error: e.message || '网络错误' });
+            }
+        }
+
+        async function submitImage() {
+            if (!currentHomework || !selectedImage) {
+                alert('请先选择要上传的图片');
+                return;
+            }
+
+            const token = localStorage.getItem('token');
+            const formData = new FormData();
+            formData.append('homework_id', currentHomework.homework_id);
+            formData.append('file', selectedImage);
+
+            try {
+                document.getElementById('image-ocr-status').innerHTML = '<div style="padding:8px;color:var(--info);font-size:13px;">&#x23F3; 正在进行 OCR 文字识别，请稍候...</div>';
+                const response = await fetch(`${API_BASE}/api/student/submit-image`, {
+                    method: 'POST',
+                    headers: { 'Authorization': `Bearer ${token}` },
+                    body: formData
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    alert('图片提交成功！OCR识别文字已随作业提交，等待教师批改');
+                    closeSubmitModal();
+                    loadHomeworks();
+                } else {
+                    showSubmitError('submitImage', result, response);
+                }
+            } catch (e) {
+                console.error('Image submit error:', e);
+                showSubmitError('submitImage', { error: e.message || '网络错误' });
+            }
+        }
+
+        async function submitHomework() {
+            const token = localStorage.getItem('token');
+            const answers = [];
+
+            currentHomework.questions.forEach(q => {
+                let answer = '';
+                if (q.type === 'single') {
+                    const radio = document.querySelector(`input[name="question-${q.question_id}"]:checked`);
+                    answer = radio ? radio.value : '';
+                } else if (q.type === 'multiple') {
+                    const checkboxes = document.querySelectorAll(`input[name="question-${q.question_id}"]:checked`);
+                    answer = Array.from(checkboxes).map(cb => cb.value);
+                } else {
+                    const textarea = document.querySelector('#answer-' + q.question_id);
+                    answer = textarea ? textarea.value : '';
+                }
+                answers.push({ question_id: q.question_id, answer });
+            });
+
+            try {
+                const response = await fetch(`${API_BASE}/api/submissions`, {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        homework_id: currentHomework.homework_id,
+                        student_id: currentUser.user_id,
+                        answers
+                    })
+                });
+
+                if (response.ok) {
+                    const result = await response.json();
+                    alert('提交成功！等待教师批改');
+                    closeSubmitModal();
+                    loadHomeworks();  // 刷新列表以更新提交状态
+                } else {
+                    let err;
+                    try {
+                        err = await response.json();
+                    } catch (e) {
+                        err = { error: `服务器返回非 JSON 响应 (HTTP ${response.status})` };
+                    }
+                    showSubmitError('submitHomework', err, response);
+                }
+            } catch (e) {
+                console.error('Submit error:', e);
+                showSubmitError('submitHomework', { error: e.message || '网络错误' });
+            }
+        }
+
+        function handleSearch(e) {
+            const keyword = e.target.value.toLowerCase().trim();
+            if (!keyword) {
+                renderHomeworks(homeworks);
+                return;
+            }
+            const filtered = homeworks.filter(hw =>
+                hw.title.toLowerCase().includes(keyword) ||
+                hw.description.toLowerCase().includes(keyword)
+            );
+            renderHomeworks(filtered);
+        }
+
+        function logout() {
+            localStorage.removeItem('token');
+            localStorage.removeItem('role');
+            window.location.href = '/';
+        }
+
+        function saveDraft() {
+            if (!currentHomework) return;
+            const answers = {};
+            currentHomework.questions.forEach(q => {
+                if (q.type === 'single') {
+                    const radio = document.querySelector(`input[name="question-${q.question_id}"]:checked`);
+                    answers[q.question_id] = radio ? radio.value : '';
+                } else if (q.type === 'multiple') {
+                    const checkboxes = document.querySelectorAll(`input[name="question-${q.question_id}"]:checked`);
+                    answers[q.question_id] = Array.from(checkboxes).map(cb => cb.value);
+                } else {
+                    const textarea = document.querySelector('#answer-' + q.question_id);
+                    answers[q.question_id] = textarea ? textarea.value : '';
+                }
+            });
+            const draftKey = `draft_${currentHomework.homework_id}`;
+            localStorage.setItem(draftKey, JSON.stringify({
+                homework_id: currentHomework.homework_id,
+                title: currentHomework.title,
+                answers: answers,
+                savedAt: new Date().toISOString()
+            }));
+            alert('草稿已保存');
+            closeSubmitModal();
+        }
+
+        function checkDrafts() {
+            homeworks.forEach(hw => {
+                const draftKey = `draft_${hw.homework_id}`;
+                const draft = localStorage.getItem(draftKey);
+                if (draft) {
+                    const data = JSON.parse(draft);
+                    const savedTime = new Date(data.savedAt).toLocaleString('zh-CN');
+                    if (confirm(`检测到作业"${hw.title}"有未提交的草稿（保存于 ${savedTime}），是否恢复？`)) {
+                        openSubmitModal(hw.homework_id);
+                        setTimeout(() => {
+                            currentHomework.questions.forEach(q => {
+                                const savedAnswer = data.answers[q.question_id];
+                                if (savedAnswer === undefined || savedAnswer === null) return;
+                                if (q.type === 'single') {
+                                    const radio = document.querySelector(`input[name="question-${q.question_id}"][value="${savedAnswer}"]`);
+                                    if (radio) radio.checked = true;
+                                } else if (q.type === 'multiple') {
+                                    const savedArr = Array.isArray(savedAnswer) ? savedAnswer : [savedAnswer];
+                                    savedArr.forEach(val => {
+                                        const cb = document.querySelector(`input[name="question-${q.question_id}"][value="${val}"]`);
+                                        if (cb) cb.checked = true;
+                                    });
+                                } else {
+                                    const textarea = document.querySelector('#answer-' + q.question_id);
+                                    if (textarea) textarea.value = savedAnswer;
+                                }
+                            });
+                        }, 200);
+                        return;
+                    } else {
+                        localStorage.removeItem(draftKey);
+                    }
+                }
+            });
+        }
+
+        // ========== 轮询感知新作业 + 最新批改通知 ==========
+        let _studentPollTimer = null;
+        let _lastNewHwCount = 0;
+        let _lastGradedId = '';
+
+        async function pollStudentCounts() {
+            const token = localStorage.getItem('token');
+            if (!token) return;
+
+            try {
+                const result = await fetchData('/api/poll/counts', token);
+                if (!result) return;
+
+                // 更新侧边栏 badge（如果在 overview 页面可见）
+                const pendingBadge = document.getElementById('pending-badge');
+                if (pendingBadge) {
+                    const pending = result.pending_count || 0;
+                    pendingBadge.textContent = pending;
+                    pendingBadge.style.display = pending > 0 ? '' : 'none';
+                }
+
+                // 新作业提醒
+                const newHw = result.new_homework_count || 0;
+                if (newHw > _lastNewHwCount && _lastNewHwCount >= 0) {
+                    showNewHomeworkToast(newHw);
+                }
+                _lastNewHwCount = newHw;
+
+                // 最新批改通知
+                const latest = result.latest_graded;
+                if (latest && latest.submission_id && latest.submission_id !== _lastGradedId) {
+                    _lastGradedId = latest.submission_id;
+                    showGradedToast(latest);
+                }
+            } catch (e) {
+                console.error('学生轮询失败:', e);
+            }
+        }
+
+        function showNewHomeworkToast(count) {
+            const existing = document.getElementById('new-hw-toast');
+            if (existing) existing.remove();
+
+            const toast = document.createElement('div');
+            toast.id = 'new-hw-toast';
+            toast.style.cssText = `
+                position: fixed; top: 20px; right: 20px; z-index: 9999;
+                background: #4caf50; color: #fff; padding: 14px 20px;
+                border-radius: 10px; box-shadow: 0 4px 20px rgba(76,175,80,0.4);
+                font-size: 14px; font-weight: 500;
+                animation: slideInRight 0.3s ease;
+                display: flex; align-items: center; gap: 10px;
+                cursor: pointer;
+            `;
+            toast.innerHTML = `<span style="font-size:20px;">&#x1F4DD;</span> 老师发布了 <strong>${count}</strong> 份新作业，快去完成吧！`;
+            toast.onclick = () => { toast.remove(); location.reload(); };
+            document.body.appendChild(toast);
+            setTimeout(() => { if (toast.parentNode) toast.remove(); }, 8000);
+        }
+
+        function showGradedToast(latest) {
+            const existing = document.getElementById('graded-toast');
+            if (existing) existing.remove();
+
+            const toast = document.createElement('div');
+            toast.id = 'graded-toast';
+            toast.style.cssText = `
+                position: fixed; top: 20px; right: 20px; z-index: 9999;
+                background: #ff9800; color: #fff; padding: 14px 20px;
+                border-radius: 10px; box-shadow: 0 4px 20px rgba(255,152,0,0.4);
+                font-size: 14px; font-weight: 500;
+                animation: slideInRight 0.3s ease;
+                display: flex; align-items: center; gap: 10px;
+                cursor: pointer;
+            `;
+            const scoreText = `${latest.score}/${latest.max_score}`;
+            toast.innerHTML = `<span style="font-size:20px;">&#x2705;</span> 《${latest.homework_title}》已批改完成，得分 <strong>${scoreText}</strong>`;
+            toast.onclick = () => { toast.remove(); location.href = '/student_result'; };
+            document.body.appendChild(toast);
+            setTimeout(() => { if (toast.parentNode) toast.remove(); }, 8000);
+        }
+
+        function startStudentPolling() {
+            pollStudentCounts();
+            _studentPollTimer = setInterval(pollStudentCounts, 30000);
+        }
+
+        function stopStudentPolling() {
+            if (_studentPollTimer) { clearInterval(_studentPollTimer); _studentPollTimer = null; }
+        }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopStudentPolling();
+            } else {
+                pollStudentCounts();
+                startStudentPolling();
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            loadHomeworks().then(() => {
+                setTimeout(checkDrafts, 500);
+            });
+            startStudentPolling();
+        });
+
+        window.addEventListener('beforeunload', stopStudentPolling);
+    </script>
+</body>
+</html>

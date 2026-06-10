@@ -1,0 +1,18 @@
+{
+  "name": "add-comments-team",
+  "leadAgentId": "dada756b2a1843078acd20be44825e53",
+  "workspacePath": "d:/软件/codebuddy project/agent",
+  "createdAt": "2026-05-24T15:24:10.161Z",
+  "options": {
+    "workspacePath": "d:/软件/codebuddy project/agent",
+    "isAutoTeam": false
+  },
+  "members": [
+    {
+      "memberId": "team-lead@add-comments-team",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    }
+  ],
+  "isAutoTeam": false
+}

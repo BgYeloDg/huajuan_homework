@@ -1,0 +1,351 @@
+{
+  "nodes": [
+    {
+      "id": "__start__",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "__start__"
+      }
+    },
+    {
+      "id": "ingest",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "ingest"
+      }
+    },
+    {
+      "id": "parse",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "parse"
+      }
+    },
+    {
+      "id": "retrieve",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "retrieve"
+      }
+    },
+    {
+      "id": "evaluate",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "evaluate"
+      }
+    },
+    {
+      "id": "plagiarism",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "plagiarism"
+      }
+    },
+    {
+      "id": "analyze",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "analyze"
+      }
+    },
+    {
+      "id": "recommend",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "recommend"
+      }
+    },
+    {
+      "id": "validate",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "validate"
+      }
+    },
+    {
+      "id": "early_warning",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "early_warning"
+      }
+    },
+    {
+      "id": "student_profile",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "student_profile"
+      }
+    },
+    {
+      "id": "retry_plan",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "retry_plan"
+      }
+    },
+    {
+      "id": "question_gen",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "question_gen"
+      }
+    },
+    {
+      "id": "tutor_advice",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "tutor_advice"
+      }
+    },
+    {
+      "id": "generate",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "generate"
+      }
+    },
+    {
+      "id": "supervisor_router",
+      "type": "runnable",
+      "data": {
+        "id": [
+          "langgraph",
+          "_internal",
+          "_runnable",
+          "RunnableCallable"
+        ],
+        "name": "supervisor_router"
+      }
+    },
+    {
+      "id": "__end__"
+    }
+  ],
+  "edges": [
+    {
+      "source": "__start__",
+      "target": "ingest"
+    },
+    {
+      "source": "analyze",
+      "target": "recommend"
+    },
+    {
+      "source": "early_warning",
+      "target": "supervisor_router"
+    },
+    {
+      "source": "evaluate",
+      "target": "plagiarism"
+    },
+    {
+      "source": "ingest",
+      "target": "parse"
+    },
+    {
+      "source": "parse",
+      "target": "retrieve"
+    },
+    {
+      "source": "plagiarism",
+      "target": "analyze",
+      "data": "to_analyze",
+      "conditional": true
+    },
+    {
+      "source": "plagiarism",
+      "target": "validate",
+      "data": "skip_analyze",
+      "conditional": true
+    },
+    {
+      "source": "question_gen",
+      "target": "supervisor_router"
+    },
+    {
+      "source": "recommend",
+      "target": "validate"
+    },
+    {
+      "source": "retrieve",
+      "target": "evaluate"
+    },
+    {
+      "source": "retry_plan",
+      "target": "supervisor_router"
+    },
+    {
+      "source": "student_profile",
+      "target": "supervisor_router"
+    },
+    {
+      "source": "supervisor_router",
+      "target": "__end__",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "early_warning",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "generate",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "question_gen",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "retry_plan",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "student_profile",
+      "conditional": true
+    },
+    {
+      "source": "supervisor_router",
+      "target": "tutor_advice",
+      "conditional": true
+    },
+    {
+      "source": "tutor_advice",
+      "target": "supervisor_router"
+    },
+    {
+      "source": "validate",
+      "target": "__end__",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "early_warning",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "generate",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "question_gen",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "retry_plan",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "student_profile",
+      "conditional": true
+    },
+    {
+      "source": "validate",
+      "target": "tutor_advice",
+      "conditional": true
+    },
+    {
+      "source": "generate",
+      "target": "__end__"
+    }
+  ]
+}

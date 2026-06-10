@@ -1,0 +1,80 @@
+# ============================================
+# 花卷智批系统 LLM 后端配置
+# 使用方法: cp env .env
+#
+# 支持双后端无缝切换，无需修改任何业务代码：
+#   LLM_BACKEND=vllm  → 学院内网 vLLM 本地部署（Qwen3-8B）
+#   LLM_BACKEND=cloud (或留空) → 外网千问云服务（阿里云百炼）
+# ============================================
+
+# 服务端口
+PORT=3000
+
+# ========== LLM 后端切换开关 ==========
+# vllm = 学院内网本地 vLLM 部署（Qwen3-8B，优先级最高）
+# 注释掉或设为 cloud = 外网千问云服务（阿里云百炼）
+LLM_BACKEND=vllm
+
+# ========== 外网千问云服务配置（仅在 LLM_BACKEND != vllm 时生效）==========
+LLM_PROVIDER=qwen
+LLM_DEFAULT_MODEL=qwen3.7-max
+
+QWEN_API_KEY=sk-e92df5cc1289436ea87b9b1dc0e63ceb
+QWEN_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+
+# ========== 学院内网 vLLM 本地部署（LLM_BACKEND=vllm 时生效）==========
+# 本地开发：先启动 SSH 隧道 ssh -L 9002:localhost:9002 -p 60042 ai4rec@222.199.207.10 -N
+# 服务器部署：直接连 localhost:9002
+VLLM_BASE_URL=http://127.0.0.1:9002/v1
+VLLM_MODEL_NAME=Qwen3-8B
+VLLM_API_KEY=sk-anything
+VLLM_TEMPERATURE=0.0
+
+# ========== 各 Agent 模型配置 ==========
+# 注意：vLLM 模式下各 Agent 会自动统一使用 VLLM_MODEL_NAME，下方模型名在 vllm 模式下无效
+# Qwen 云服务可用模型: qwen-plus, qwen-turbo, qwen-max, qwen3.7-max
+PARSER_MODEL=qwen3.7-max
+GRADING_MODEL=qwen3.7-max
+GRADING_KNOWLEDGE_MODEL=qwen3.7-max
+AUTO_GRADING_MODEL=qwen3.7-max
+AUTO_GRADING_FAST_MODEL=qwen3.7-max
+RETRIEVAL_MODEL=qwen3.7-max
+VALIDATION_MODEL=qwen3.7-max
+OUTPUT_MODEL=qwen3.7-max
+ANALYSIS_MODEL=qwen3.7-max
+TUTOR_MODEL=qwen3.7-max
+TUTOR_FAST_MODEL=qwen3.7-max
+RECOMMENDATION_MODEL=qwen3.7-max
+EARLY_WARNING_MODEL=qwen3.7-max
+PLAGIARISM_MODEL=qwen3.7-max
+STUDENT_PROFILE_MODEL=qwen3.7-max
+QUESTION_GEN_MODEL=qwen3.7-max
+QUESTION_GEN_FAST_MODEL=qwen3.7-max
+RETRY_MODEL=qwen3.7-max
+RETRY_FAST_MODEL=qwen3.7-max
+DIFFICULTY_MODEL=qwen3.7-max
+VECTORIZATION_MODEL=qwen3.7-max
+SUPERVISOR_MODEL=qwen3.7-max
+
+# ========== SiliconFlow Embedding API 配置 ==========
+SILICONFLOW_API_KEY=sk-rylenvttkzmetgkfmgierzszsgxnoonjqtpwhcxflmyuogsy
+SILICONFLOW_BASE_URL=https://api.siliconflow.cn/v1
+EMBEDDING_MODEL=BAAI/bge-large-zh-v1.5
+#  可选embedding API 配置
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+HF_ENDPOINT=https://hf-mirror.com
+MAX_SEARCH_RESULTS=5
+VECTOR_STORE_PATH=./vector_store
+
+
+
+
+# ========== PaddleOCR-VL API 配置 ==========
+PADDLEOCR_TOKEN=2d0deccb7dbc3e2d9d1dd41ab3522f1f18864866
+
+# ========== MySQL 数据库配置 ==========
+MYSQL_HOST=localhost
+MYSQL_PORT=3306
+MYSQL_USER=root
+MYSQL_PASSWORD=123456
+MYSQL_DATABASE=huajuan_zhipi

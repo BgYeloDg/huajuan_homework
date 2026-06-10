@@ -1,0 +1,803 @@
+[
+  {
+    "homework_id": "hw003",
+    "title": "英语：定语从句专项练习",
+    "subject": "english",
+    "description": "定语从句专项训练",
+    "questions": [
+      {
+        "question_id": "q1",
+        "type": "single",
+        "content": "This is the book ____ I bought yesterday.",
+        "options": [
+          "A. who",
+          "B. which",
+          "C. what",
+          "D. whom"
+        ],
+        "score": 10,
+        "correct_answer": "B"
+      },
+      {
+        "question_id": "q2",
+        "type": "single",
+        "content": "The girl ____ is standing there is my sister.",
+        "options": [
+          "A. which",
+          "B. whom",
+          "C. who",
+          "D. what"
+        ],
+        "score": 10,
+        "correct_answer": "C"
+      },
+      {
+        "question_id": "q3",
+        "type": "essay",
+        "content": "用定语从句描述你最喜欢的一本书",
+        "score": 20
+      }
+    ],
+    "max_score": 40,
+    "deadline": "2026-06-02",
+    "status": "closed",
+    "created_by": "teacher2",
+    "created_at": "2026-05-24",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": null,
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw007",
+    "title": "管理学测试-2302班专用",
+    "subject": "管理科学",
+    "description": "第三章知识测试",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT分析的S代表什么？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-15T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw011",
+    "title": "管理学测试-2302班专用",
+    "subject": "管理科学",
+    "description": "第三章知识测试",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT分析的S代表什么？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-15T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw012",
+    "title": "管理学-AI辅助测试",
+    "subject": "管理科学",
+    "description": "AI辅助模式批改测试",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-15T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "ai_assisted",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw013",
+    "title": "管理学-半自动测试",
+    "subject": "管理科学",
+    "description": "半自动模式批改测试",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-15T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw014",
+    "title": "管理学-全自动测试",
+    "subject": "管理科学",
+    "description": "全自动模式批改测试",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-15T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "full_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw015",
+    "title": "管理学-2302班测试",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw016",
+    "title": "测试-AI辅助",
+    "subject": "管理科学",
+    "description": "AI辅助模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "ai_assisted",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw017",
+    "title": "测试-半自动",
+    "subject": "管理科学",
+    "description": "半自动模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw018",
+    "title": "测试-全自动",
+    "subject": "管理科学",
+    "description": "全自动模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "full_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw019",
+    "title": "测试-2302班",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-25T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw020",
+    "title": "测试-AI辅助",
+    "subject": "管理科学",
+    "description": "AI辅助模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "ai_assisted",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw021",
+    "title": "测试-半自动",
+    "subject": "管理科学",
+    "description": "半自动模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw023",
+    "title": "测试自动解析",
+    "subject": "math",
+    "description": "测试",
+    "questions": [
+      {
+        "id": 1,
+        "type": "简答题",
+        "content": "简述操作系统的核心功能及主要作用。",
+        "options": null,
+        "expected_answer": null,
+        "score": 20,
+        "difficulty": "中等",
+        "question_id": 1,
+        "correct_answer": null
+      },
+      {
+        "id": 2,
+        "type": "简答题",
+        "content": "简述进程与线程的区别与联系。",
+        "options": null,
+        "expected_answer": null,
+        "score": 20,
+        "difficulty": "中等",
+        "question_id": 2,
+        "correct_answer": null
+      },
+      {
+        "id": 4,
+        "type": "简答题",
+        "content": "简述操作系统中死锁的产生条件及解决死锁的常用方法。",
+        "options": null,
+        "expected_answer": null,
+        "score": 20,
+        "difficulty": "中等",
+        "question_id": 4,
+        "correct_answer": null
+      },
+      {
+        "id": 5,
+        "type": "简答题",
+        "content": "简述文件系统的作用及常见的文件物理存储结构。",
+        "options": null,
+        "expected_answer": null,
+        "score": 20,
+        "difficulty": "中等",
+        "question_id": 5,
+        "correct_answer": null
+      }
+    ],
+    "max_score": 100,
+    "deadline": "2026-12-31",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-10",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "class001",
+    "ai_mode": "semi_auto",
+    "file_content": "计算机操作系统练习题\n一、简答题（共5题，满分100分）\n1. 简述操作系统的核心功能及主要作用。（20分）\n2. 简述进程与线程的区别与联系。（20分）\n4. 简述操作系统中死锁的产生条件及解决死锁的常用方法。（20分）\n5. 简述文件系统的作用及常见的文件物理存储结构。（20分）",
+    "file_path": "c:\\Users\\tata\\Desktop\\agent1\\uploads\\200df1bee98e43ee978825ec597462bb.docx"
+  },
+  {
+    "homework_id": "hw027",
+    "title": "测试-2302班",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-25T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw028",
+    "title": "测试-AI辅助",
+    "subject": "管理科学",
+    "description": "AI辅助模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "ai_assisted",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw031",
+    "title": "测试-2302班",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-25T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw032",
+    "title": "测试-AI辅助",
+    "subject": "管理科学",
+    "description": "AI辅助模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "ai_assisted",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw033",
+    "title": "测试-半自动",
+    "subject": "管理科学",
+    "description": "半自动模式批改",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "管理的核心职能是？",
+        "options": [
+          "决策",
+          "组织",
+          "领导",
+          "控制"
+        ],
+        "score": 5,
+        "correct_answer": "A"
+      },
+      {
+        "type": "short_answer",
+        "title": "简述泰勒的科学管理理论。",
+        "score": 10
+      }
+    ],
+    "max_score": 15,
+    "deadline": "2026-06-20T23:59",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2301班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw035",
+    "title": "测试-2302班",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-25T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw039",
+    "title": "测试-2302班",
+    "subject": "管理科学",
+    "description": "2302班专用",
+    "questions": [
+      {
+        "type": "choice",
+        "title": "SWOT的S代表？",
+        "options": [
+          "优势",
+          "劣势",
+          "机会",
+          "威胁"
+        ],
+        "score": 10
+      }
+    ],
+    "max_score": 10,
+    "deadline": "2026-06-25T23:59",
+    "status": "active",
+    "created_by": "teacher2",
+    "created_at": "2026-06-03",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学2302班",
+    "ai_mode": "semi_auto",
+    "file_content": "",
+    "file_path": ""
+  },
+  {
+    "homework_id": "hw043",
+    "title": "管理学期末作业-OCR文档",
+    "subject": "管理学",
+    "description": "请阅读文档内容后回答问题",
+    "questions": [
+      {
+        "type": "简答题",
+        "title": "什么是科学管理？",
+        "maxScore": 10
+      },
+      {
+        "type": "简答题",
+        "title": "霍桑实验的主要发现有哪些？",
+        "maxScore": 15
+      }
+    ],
+    "max_score": 25,
+    "deadline": "2026-07-06",
+    "status": "active",
+    "created_by": "teacher1",
+    "created_at": "2026-06-06",
+    "course_id": null,
+    "chapter_id": null,
+    "section_id": null,
+    "class_id": "管理科学 2301班",
+    "ai_mode": "semi_auto",
+    "file_content": "第1章 管理学概述\n1. 什么是科学管理？请简述其核心原则。（10分）\n科学管理是由泰勒提出的一种管理方法，其核心原则包括：科学分工、标准化操作、差别计件工资制和职能工长制。\n\n第2章 组织行为\n2. 霍桑实验的主要发现有哪些？对管理理论发展有何影响？（15分）\n霍桑实验由梅奥主持，揭示了人际关系对生产效率的重要影响，提出了\"社会人\"假设，标志着行为科学管理理论的诞生。",
+    "file_path": ""
+  }
+]

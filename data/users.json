@@ -1,0 +1,44 @@
+[
+  {
+    "user_id": "teacher1",
+    "username": "张老师",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "teacher",
+    "class_name": "管理科学2301班"
+  },
+  {
+    "user_id": "teacher2",
+    "username": "李老师",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "teacher",
+    "class_name": "管理科学2302班"
+  },
+  {
+    "user_id": "student1",
+    "username": "塔塔同学",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "student",
+    "class_name": "管理科学2301班"
+  },
+  {
+    "user_id": "student2",
+    "username": "小明同学",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "student",
+    "class_name": "管理科学2301班"
+  },
+  {
+    "user_id": "student3",
+    "username": "小红同学",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "student",
+    "class_name": "管理科学2302班"
+  },
+  {
+    "user_id": "student6",
+    "username": "张三同学",
+    "password": "e10adc3949ba59abbe56e057f20f883e",
+    "role": "student",
+    "class_name": "管理科学2301班"
+  }
+]

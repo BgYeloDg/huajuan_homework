@@ -1,0 +1,457 @@
+/* ============================================
+   花卷智批系统 - 移动端响应式适配 (D-18)
+   适用于：学生端/教师端所有 20 个 HTML 页面
+   ============================================ */
+
+/* === 平板端 (768px - 1024px) === */
+@media screen and (max-width: 1024px) {
+    :root {
+        --sidebar-width: 200px;
+        --content-padding: 16px;
+    }
+
+    .sidebar {
+        width: 200px !important;
+    }
+
+    .main-content,
+    .content-area {
+        margin-left: 200px !important;
+    }
+
+    /* 表格：允许水平滚动 */
+    .data-table,
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+
+    .data-table th,
+    .data-table td,
+    table th,
+    table td {
+        min-width: 100px;
+    }
+
+    /* 卡片网格：2 列 */
+    .card-grid,
+    .dashboard-cards,
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    /* 表单：减少宽度 */
+    .form-container,
+    .settings-form {
+        max-width: 100% !important;
+        padding: 16px !important;
+    }
+}
+
+/* === 手机端 (< 768px) === */
+@media screen and (max-width: 767px) {
+    :root {
+        --sidebar-width: 0px;
+        --topbar-height: 50px;
+        --content-padding: 12px;
+    }
+
+    html {
+        font-size: 13px;
+    }
+
+    body {
+        font-size: 0.9rem;
+    }
+
+    /* --- 侧边栏：默认隐藏，通过汉堡菜单切换 --- */
+    .sidebar {
+        position: fixed !important;
+        left: -280px !important;
+        top: 0 !important;
+        width: 280px !important;
+        height: 100vh !important;
+        z-index: 1000 !important;
+        transition: left 0.3s ease !important;
+        box-shadow: 2px 0 20px rgba(0,0,0,0.15);
+    }
+
+    .sidebar.open,
+    .sidebar.active {
+        left: 0 !important;
+    }
+
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.5);
+        z-index: 999;
+    }
+
+    .sidebar.open ~ .sidebar-overlay,
+    .sidebar.active ~ .sidebar-overlay {
+        display: block !important;
+    }
+
+    /* --- 汉堡菜单按钮 --- */
+    .mobile-menu-btn {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        font-size: 1.5rem;
+        cursor: pointer;
+        border: none;
+        background: transparent;
+        color: inherit;
+        margin-right: 8px;
+    }
+
+    /* --- 主内容区：全宽 --- */
+    .main-content,
+    .content-area,
+    .page-content {
+        margin-left: 0 !important;
+        padding: var(--content-padding) !important;
+        width: 100% !important;
+    }
+
+    /* --- 顶部栏 --- */
+    .topbar,
+    .top-bar,
+    .navbar,
+    header {
+        height: var(--topbar-height) !important;
+        padding: 0 12px !important;
+    }
+
+    .topbar .user-info span,
+    .topbar .breadcrumb {
+        display: none;
+    }
+
+    /* --- 卡片网格：单列 --- */
+    .card-grid,
+    .dashboard-cards,
+    .stats-grid,
+    .features-grid,
+    .knowledge-grid {
+        grid-template-columns: 1fr !important;
+        gap: 10px !important;
+    }
+
+    /* --- 统计卡片 --- */
+    .stat-card {
+        padding: 12px !important;
+    }
+
+    .stat-card .stat-value {
+        font-size: 1.5rem !important;
+    }
+
+    /* --- 表格：水平滚动 --- */
+    .data-table,
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        font-size: 0.8rem;
+    }
+
+    .data-table th,
+    .data-table td,
+    table th,
+    table td {
+        padding: 8px 10px !important;
+        min-width: 80px;
+    }
+
+    /* --- 表单：全宽堆叠 --- */
+    .form-group {
+        flex-direction: column !important;
+        gap: 4px !important;
+    }
+
+    .form-group label {
+        width: 100% !important;
+        margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100% !important;
+        font-size: 16px !important;  /* 防 iOS 缩放 */
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="search"],
+    select,
+    textarea {
+        font-size: 16px !important;  /* 防 iOS 自动缩放 */
+        padding: 10px 12px !important;
+    }
+
+    /* --- 按钮：全宽 + 触控友好 --- */
+    button,
+    .btn,
+    .button {
+        min-height: 44px !important;
+        min-width: 44px !important;
+        padding: 10px 20px !important;
+        font-size: 0.9rem !important;
+    }
+
+    .btn-group,
+    .action-buttons {
+        flex-direction: column !important;
+        gap: 8px !important;
+        width: 100% !important;
+    }
+
+    .btn-group button,
+    .btn-group .btn,
+    .action-buttons button,
+    .action-buttons .btn {
+        width: 100% !important;
+    }
+
+    /* --- 模态框：全屏 --- */
+    .modal-content,
+    .modal-dialog {
+        width: 95vw !important;
+        max-width: 95vw !important;
+        margin: 10px auto !important;
+        border-radius: 12px !important;
+        max-height: 90vh !important;
+        overflow-y: auto !important;
+    }
+
+    .modal-body {
+        padding: 12px !important;
+    }
+
+    /* --- 弹窗/Toast --- */
+    .toast,
+    .notification {
+        width: 90vw !important;
+        left: 5vw !important;
+        right: 5vw !important;
+    }
+
+    /* --- 两列布局 → 单列 --- */
+    .two-col,
+    .split-layout,
+    .row-layout {
+        flex-direction: column !important;
+        gap: 12px !important;
+    }
+
+    .two-col > *,
+    .split-layout > *,
+    .row-layout > * {
+        width: 100% !important;
+    }
+
+    /* --- 设置页面 --- */
+    .settings-section {
+        padding: 12px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .settings-section h3 {
+        font-size: 1rem !important;
+    }
+
+    .settings-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* --- 标签/徽章：调整大小 --- */
+    .badge,
+    .tag,
+    .label-tag {
+        font-size: 0.75rem !important;
+        padding: 2px 8px !important;
+    }
+
+    /* --- 知识库/文档列表 --- */
+    .doc-list-item,
+    .knowledge-item {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 4px !important;
+    }
+
+    .doc-list-item .doc-actions,
+    .knowledge-item .item-actions {
+        width: 100% !important;
+        justify-content: flex-start !important;
+        margin-top: 6px;
+    }
+
+    /* --- 作业题目编辑 --- */
+    .question-editor {
+        padding: 10px !important;
+    }
+
+    .question-editor .option-row {
+        flex-direction: column !important;
+        gap: 4px !important;
+    }
+
+    /* --- 批改详情 --- */
+    .grade-detail-card {
+        padding: 12px !important;
+    }
+
+    /* --- 文件上传 --- */
+    .upload-area {
+        padding: 20px 12px !important;
+        min-height: 120px !important;
+    }
+
+    .upload-area .upload-icon {
+        font-size: 2rem !important;
+    }
+
+    /* --- 进度条/图表 --- */
+    .chart-container,
+    .chart-wrapper {
+        max-height: 250px !important;
+    }
+
+    .radar-chart,
+    .bar-chart {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    /* --- 搜索栏 --- */
+    .search-bar {
+        flex-direction: column !important;
+        gap: 8px !important;
+    }
+
+    .search-bar input {
+        width: 100% !important;
+    }
+
+    /* --- 分页 --- */
+    .pagination {
+        flex-wrap: wrap !important;
+        gap: 4px !important;
+        justify-content: center !important;
+    }
+
+    .pagination button,
+    .pagination .page-btn {
+        min-width: 36px !important;
+        min-height: 36px !important;
+        padding: 6px 10px !important;
+    }
+
+    /* --- 面包屑：简化为图标 --- */
+    .breadcrumb .separator,
+    .breadcrumb span:not(:last-child) {
+        display: none;
+    }
+
+    /* --- AI 聊天面板 --- */
+    .chat-panel {
+        width: 100% !important;
+        height: 60vh !important;
+    }
+
+    .chat-messages {
+        max-height: calc(60vh - 100px) !important;
+    }
+
+    /* --- 隐藏桌面端专用元素 --- */
+    .desktop-only {
+        display: none !important;
+    }
+
+    /* --- 显示移动端专用元素 --- */
+    .mobile-only {
+        display: block !important;
+    }
+
+    /* --- 下拉菜单：全宽 --- */
+    .dropdown-menu {
+        width: 100vw !important;
+        left: 0 !important;
+        right: 0 !important;
+        border-radius: 0 !important;
+    }
+}
+
+/* === 小屏手机 (< 400px) === */
+@media screen and (max-width: 399px) {
+    html {
+        font-size: 12px;
+    }
+
+    .stat-card .stat-value {
+        font-size: 1.3rem !important;
+    }
+
+    .card-title,
+    .section-title {
+        font-size: 1rem !important;
+    }
+
+    button,
+    .btn {
+        padding: 8px 14px !important;
+        font-size: 0.85rem !important;
+    }
+}
+
+/* === 通用：移动端触控增强 === */
+@media (hover: none) and (pointer: coarse) {
+    /* 增大可点击区域 */
+    a, button, .btn, .clickable, [role="button"] {
+        cursor: pointer;
+    }
+
+    /* 移除 hover 效果（触屏无 hover） */
+    .card:hover,
+    .btn:hover,
+    .menu-item:hover {
+        transform: none !important;
+    }
+
+    /* 增加间距防止误触 */
+    .menu-item,
+    .nav-item,
+    .list-item {
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+    }
+}
+
+/* === 打印样式 === */
+@media print {
+    .sidebar,
+    .topbar,
+    .mobile-menu-btn,
+    .no-print {
+        display: none !important;
+    }
+
+    .main-content,
+    .content-area {
+        margin-left: 0 !important;
+        padding: 0 !important;
+    }
+}

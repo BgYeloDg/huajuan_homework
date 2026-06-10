@@ -1,0 +1,485 @@
+[LLMClient] Provider: qwen, Base URL: https://dashscope.aliyuncs.com/compatible-mode/v1, Default Model: qwen3.7-max
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+[LLMClient] Provider: qwen, Base URL: https://dashscope.aliyuncs.com/compatible-mode/v1, Default Model: qwen3.7-max
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+Loaded FAISS index with 12 documents
+INFO:     127.0.0.1:50485 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50492 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50492 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50512 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50770 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50770 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50774 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50774 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "GET /api/student/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "GET /api/student/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50897 - "GET /api/student/assignments?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDYiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1NGUwOVx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODA5MTQxNDV9.uZoWic1LykETdY2wqLZk_WpE25RJ60-I7LiIabj1fJ4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50897 - "GET /api/homeworks/hw023 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50898 - "GET /api/student/submissions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50898 - "GET /api/student/analysis/score-trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50898 - "GET /api/student/analysis/knowledge-mastery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50898 - "GET /api/student/analysis/weak-points HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50925 - "GET /api/student/assignments?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDYiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1NGUwOVx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODA5MTQxNDV9.uZoWic1LykETdY2wqLZk_WpE25RJ60-I7LiIabj1fJ4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50925 - "GET /api/student/submissions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50925 - "GET /api/student/analysis/score-trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50926 - "GET /api/student/analysis/knowledge-mastery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50925 - "GET /api/student/analysis/weak-points HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51108 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51108 - "GET /api/analysis/trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51121 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51150 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51160 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51170 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51177 - "GET /api/analysis/trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /student_analysis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /css/responsive.css HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51210 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51210 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51225 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51228 - "GET /api/analysis/trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51243 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51243 - "GET /api/student/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/student/assignments?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDYiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1NGUwOVx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODA5MTQxNDV9.uZoWic1LykETdY2wqLZk_WpE25RJ60-I7LiIabj1fJ4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51260 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51244 - "GET /api/student/analysis/score-trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51243 - "GET /api/student/analysis/knowledge-mastery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51250 - "GET /api/student/analysis/weak-points HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51262 - "GET /api/analysis/trend HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51298 - "GET /api/student/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51298 - "GET /api/student/knowledge/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51298 - "GET /api/student/wrong-questions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51298 - "GET /api/student/wrong-questions/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51299 - "POST /api/student/retry-similar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51349 - "GET /api/student/knowledge-favorites HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51351 - "GET /api/student/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "POST /api/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "GET /api/teacher/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "GET /api/teacher/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "GET /api/teacher/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "GET /api/teacher/assignments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51376 - "GET /api/teacher/submissions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51380 - "POST /api/llm/review-answer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51382 - "POST /api/llm/review-answer HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51380 - "GET /api/teacher/knowledge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51531 - "GET /api/teacher/analysis/knowledge-mastery HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51530 - "GET /api/teacher/analysis/score-distribution HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51532 - "GET /api/teacher/analysis/error-analysis HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52336 - "GET /api/teacher/assignments HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52336 - "GET /api/teacher/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52486 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52338 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52488 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52488 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52488 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52488 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52488 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52538 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52538 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52538 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52538 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52668 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52669 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52669 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52671 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52671 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52669 - "GET /static/js/interaction-enhance.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52671 - "GET /static/css/responsive.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET /static/assets/huajuan_icon.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52680 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52681 - "GET /api/studentlist HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52681 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52681 - "GET /api/homeworks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52681 - "GET /api/studentlist HTTP/1.1" 200 OK
+POST   /api/login                                         → 200 (0.001s)
+2026-06-07 10:27:47 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-07 10:27:47 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-07 10:27:51 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-07 10:27:52 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.002s)
+2026-06-07 10:27:57 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-07 10:28:57 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 10:28:57 | INFO    | main                 | POST   /api/llm/review-answer                             → 200 (43.169s)
+2026-06-07 10:29:48 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 10:29:48 | INFO    | main                 | POST   /api/llm/review-answer                             → 200 (50.450s)
+2026-06-07 10:29:48 | INFO    | main                 | GET    /api/teacher/knowledge                             → 200 (0.006s)
+2026-06-07 10:29:48 | INFO    | main                 | GET    /api/teacher/analysis/knowledge-mastery            → 200 (0.004s)
+2026-06-07 10:29:48 | INFO    | main                 | GET    /api/teacher/analysis/score-distribution           → 200 (0.005s)
+2026-06-07 10:29:48 | INFO    | main                 | GET    /api/teacher/analysis/error-analysis               → 200 (0.007s)
+2026-06-07 10:32:45 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.003s)
+2026-06-07 10:32:46 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-07 10:33:23 | INFO    | main                 | GET    /                                                  → 200 (0.003s)
+2026-06-07 10:33:23 | INFO    | main                 | GET    /static/css/responsive.css                         → 200 (0.002s)
+2026-06-07 10:33:23 | INFO    | main                 | GET    /static/js/interaction-enhance.js                  → 200 (0.002s)
+2026-06-07 10:33:23 | INFO    | main                 | GET    /static/assets/huajuan_icon.jpg                    → 200 (0.002s)
+2026-06-07 10:33:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-07 10:33:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.003s)
+2026-06-07 10:33:25 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.000s)
+2026-06-07 10:33:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-07 10:33:26 | INFO    | main                 | GET    /favicon.ico                                       → 404 (0.001s)
+2026-06-07 10:33:26 | WARNING | main                 |   ⚠ GET /favicon.ico returned 404
+2026-06-07 10:33:45 | INFO    | main                 | GET    /                                                  → 200 (0.002s)
+2026-06-07 10:33:45 | INFO    | main                 | GET    /static/css/responsive.css                         → 200 (0.001s)
+2026-06-07 10:33:45 | INFO    | main                 | GET    /static/js/interaction-enhance.js                  → 200 (0.002s)
+2026-06-07 10:33:45 | INFO    | main                 | GET    /static/assets/huajuan_icon.jpg                    → 200 (0.001s)
+2026-06-07 10:33:46 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-07 10:33:46 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-07 10:33:46 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.000s)
+2026-06-07 10:33:46 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-07 10:33:47 | INFO    | main                 | GET    /favicon.ico                                       → 404 (0.000s)
+2026-06-07 10:33:47 | WARNING | main                 |   ⚠ GET /favicon.ico returned 404
+2026-06-07 10:34:56 | INFO    | main                 | GET    /                                                  → 200 (0.001s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/css/responsive.css                         → 200 (0.002s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/js/interaction-enhance.js                  → 200 (0.004s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/assets/huajuan_icon.jpg                    → 200 (0.002s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /                                                  → 200 (0.002s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/css/responsive.css                         → 200 (0.004s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/js/interaction-enhance.js                  → 200 (0.004s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/assets/huajuan_icon.jpg                    → 200 (0.005s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /                                                  → 200 (0.002s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/js/interaction-enhance.js                  → 200 (0.004s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/css/responsive.css                         → 200 (0.006s)
+2026-06-07 10:34:57 | INFO    | main                 | GET    /static/assets/huajuan_icon.jpg                    → 200 (0.006s)
+2026-06-07 10:35:03 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-07 10:35:03 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-07 10:35:03 | INFO    | main                 | GET    /favicon.ico                                       → 404 (0.000s)
+2026-06-07 10:35:03 | WARNING | main                 |   ⚠ GET /favicon.ico returned 404
+2026-06-07 10:35:03 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.000s)
+2026-06-07 10:35:03 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.000s)
+2026-06-10 02:49:01 | INFO    | main                 | GET    /api/agent/supervisor/schema                       → 200 (0.005s)
+2026-06-10 02:49:01 | INFO    | httpx                | HTTP Request: GET http://testserver/api/agent/supervisor/schema "HTTP/1.1 200 OK"
+2026-06-10 02:49:14 | INFO    | main                 | GET    /api/agent/supervisor/health                       → 200 (13.118s)
+2026-06-10 02:49:14 | INFO    | httpx                | HTTP Request: GET http://testserver/api/agent/supervisor/health "HTTP/1.1 200 OK"
+2026-06-10 02:49:26 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 02:49:26 | INFO    | main                 | POST   /api/agent/chat                                    → 200 (11.901s)
+2026-06-10 02:49:26 | INFO    | httpx                | HTTP Request: POST http://testserver/api/agent/chat "HTTP/1.1 200 OK"
+2026-06-10 02:49:54 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 02:49:54 | INFO    | main                 | POST   /api/student/ai-chat                               → 200 (28.143s)
+2026-06-10 02:49:54 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/ai-chat "HTTP/1.1 200 OK"
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 02:50:27 | INFO    | main                 | POST   /api/student/ai-chat                               → 200 (33.382s)
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/ai-chat "HTTP/1.1 200 OK"
+2026-06-10 02:50:27 | INFO    | main                 | DELETE /api/student/wrong-questions/wb001                 → 404 (0.002s)
+2026-06-10 02:50:27 | WARNING | main                 |   ⚠ DELETE /api/student/wrong-questions/wb001 returned 404
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/wrong-questions/wb001 "HTTP/1.1 404 Not Found"
+2026-06-10 02:50:27 | INFO    | main                 | POST   /api/student/wrong-questions/wb001/resolve         → 404 (0.002s)
+2026-06-10 02:50:27 | WARNING | main                 |   ⚠ POST /api/student/wrong-questions/wb001/resolve returned 404
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/wrong-questions/wb001/resolve "HTTP/1.1 404 Not Found"
+2026-06-10 02:50:27 | INFO    | main                 | POST   /api/grade                                         → 403 (0.003s)
+2026-06-10 02:50:27 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:50:27 | INFO    | main                 | POST   /api/grade                                         → 403 (0.001s)
+2026-06-10 02:50:27 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:50:27 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:51:37 | INFO    | main                 | GET    /api/agent/supervisor/schema                       → 200 (0.004s)
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: GET http://testserver/api/agent/supervisor/schema "HTTP/1.1 200 OK"
+2026-06-10 02:51:37 | INFO    | main                 | DELETE /api/student/wrong-questions/wb001                 → 404 (0.006s)
+2026-06-10 02:51:37 | WARNING | main                 |   ⚠ DELETE /api/student/wrong-questions/wb001 returned 404
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/wrong-questions/wb001 "HTTP/1.1 404 Not Found"
+2026-06-10 02:51:37 | INFO    | main                 | POST   /api/student/wrong-questions/wb001/resolve         → 404 (0.003s)
+2026-06-10 02:51:37 | WARNING | main                 |   ⚠ POST /api/student/wrong-questions/wb001/resolve returned 404
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/wrong-questions/wb001/resolve "HTTP/1.1 404 Not Found"
+2026-06-10 02:51:37 | INFO    | main                 | DELETE /api/student/knowledge-favorites/col999            → 404 (0.002s)
+2026-06-10 02:51:37 | WARNING | main                 |   ⚠ DELETE /api/student/knowledge-favorites/col999 returned 404
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/knowledge-favorites/col999 "HTTP/1.1 404 Not Found"
+2026-06-10 02:51:37 | INFO    | main                 | POST   /api/grade                                         → 403 (0.003s)
+2026-06-10 02:51:37 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:51:37 | INFO    | main                 | POST   /api/grade                                         → 403 (0.001s)
+2026-06-10 02:51:37 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:51:37 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:52:08 | INFO    | main                 | GET    /api/agent/supervisor/schema                       → 200 (0.005s)
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: GET http://testserver/api/agent/supervisor/schema "HTTP/1.1 200 OK"
+2026-06-10 02:52:08 | INFO    | main                 | DELETE /api/student/wrong-questions/wb001                 → 404 (0.003s)
+2026-06-10 02:52:08 | WARNING | main                 |   ⚠ DELETE /api/student/wrong-questions/wb001 returned 404
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/wrong-questions/wb001 "HTTP/1.1 404 Not Found"
+2026-06-10 02:52:08 | INFO    | main                 | POST   /api/student/wrong-questions/wb001/resolve         → 404 (0.002s)
+2026-06-10 02:52:08 | WARNING | main                 |   ⚠ POST /api/student/wrong-questions/wb001/resolve returned 404
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/wrong-questions/wb001/resolve "HTTP/1.1 404 Not Found"
+2026-06-10 02:52:08 | INFO    | main                 | DELETE /api/student/knowledge-favorites/col999            → 404 (0.001s)
+2026-06-10 02:52:08 | WARNING | main                 |   ⚠ DELETE /api/student/knowledge-favorites/col999 returned 404
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/knowledge-favorites/col999 "HTTP/1.1 404 Not Found"
+2026-06-10 02:52:08 | INFO    | main                 | POST   /api/grade                                         → 403 (0.003s)
+2026-06-10 02:52:08 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:52:08 | INFO    | main                 | POST   /api/grade                                         → 403 (0.001s)
+2026-06-10 02:52:08 | WARNING | main                 |   ⚠ POST /api/grade returned 403
+2026-06-10 02:52:08 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade "HTTP/1.1 403 Forbidden"
+2026-06-10 02:52:47 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 02:52:47 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 02:52:47 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 02:52:47 | INFO    | main                 | POST   /api/login                                         → 200 (0.358s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | POST   /api/grade                                         → 200 (0.006s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: POST http://testserver/api/grade?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidGVhY2hlcjEiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1ODAwMVx1NWUwOCIsInJvbGUiOiJ0ZWFjaGVyIiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.nwdzxX1jDIG9jIqYUTDwXIZWF6Qq_FWtb01K5um37j0 "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | GET    /api/student/wrong-questions                       → 200 (0.002s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: GET http://testserver/api/student/wrong-questions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidGVhY2hlcjEiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1ODAwMVx1NWUwOCIsInJvbGUiOiJ0ZWFjaGVyIiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.nwdzxX1jDIG9jIqYUTDwXIZWF6Qq_FWtb01K5um37j0 "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | GET    /api/student/knowledge-favorites                   → 200 (0.002s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: GET http://testserver/api/student/knowledge-favorites?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidGVhY2hlcjEiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1ODAwMVx1NWUwOCIsInJvbGUiOiJ0ZWFjaGVyIiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.nwdzxX1jDIG9jIqYUTDwXIZWF6Qq_FWtb01K5um37j0 "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | POST   /api/login                                         → 200 (0.002s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | DELETE /api/student/wrong-questions/wb001                 → 200 (0.003s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/wrong-questions/wb001?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.bI_AaZLQCbdQhrf24svdz_4Q-UQfM0iMrfnhSQlyed0 "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | DELETE /api/student/knowledge-favorites/col001            → 200 (0.003s)
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/knowledge-favorites/col001?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.bI_AaZLQCbdQhrf24svdz_4Q-UQfM0iMrfnhSQlyed0 "HTTP/1.1 200 OK"
+2026-06-10 02:52:47 | INFO    | main                 | POST   /api/student/wrong-questions/wb001/resolve         → 404 (0.002s)
+2026-06-10 02:52:47 | WARNING | main                 |   ⚠ POST /api/student/wrong-questions/wb001/resolve returned 404
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/wrong-questions/wb001/resolve?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.bI_AaZLQCbdQhrf24svdz_4Q-UQfM0iMrfnhSQlyed0 "HTTP/1.1 404 Not Found"
+2026-06-10 02:52:47 | INFO    | main                 | DELETE /api/student/wrong-questions/wb003                 → 404 (0.001s)
+2026-06-10 02:52:47 | WARNING | main                 |   ⚠ DELETE /api/student/wrong-questions/wb003 returned 404
+2026-06-10 02:52:47 | INFO    | httpx                | HTTP Request: DELETE http://testserver/api/student/wrong-questions/wb003?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDYzNjd9.bI_AaZLQCbdQhrf24svdz_4Q-UQfM0iMrfnhSQlyed0 "HTTP/1.1 404 Not Found"
+2026-06-10 03:01:21 | INFO    | main                 | GET    /                                                  → 200 (0.211s)
+2026-06-10 03:01:21 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.019s)
+2026-06-10 03:01:21 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.011s)
+2026-06-10 03:01:21 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.003s)
+2026-06-10 03:01:21 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.005s)
+2026-06-10 03:01:21 | INFO    | main                 | GET    /favicon.ico                                       → 404 (0.002s)
+2026-06-10 03:01:21 | WARNING | main                 |   ⚠ GET /favicon.ico returned 404
+2026-06-10 03:01:21 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-10 03:01:22 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.003s)
+2026-06-10 03:01:24 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.004s)
+2026-06-10 03:01:38 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.003s)
+2026-06-10 03:01:53 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.003s)
+2026-06-10 03:02:38 | INFO    | main                 | GET    /api/teacher/knowledge                             → 200 (0.003s)
+2026-06-10 03:02:47 | INFO    | main                 | DELETE /api/teacher/knowledge/cc2d9733fcd8                → 200 (0.014s)
+2026-06-10 03:02:52 | INFO    | main                 | DELETE /api/teacher/knowledge/45fd82b1d811                → 200 (0.003s)
+2026-06-10 03:02:57 | INFO    | main                 | DELETE /api/teacher/knowledge/cbe46290c58e                → 200 (0.003s)
+2026-06-10 03:03:09 | INFO    | main                 | POST   /api/teacher/knowledge                             → 200 (0.008s)
+2026-06-10 03:03:09 | INFO    | main                 | POST   /api/teacher/knowledge                             → 200 (0.006s)
+2026-06-10 03:03:25 | INFO    | main                 | GET    /api/teacher/analysis/score-distribution           → 200 (0.002s)
+2026-06-10 03:03:25 | INFO    | main                 | GET    /api/teacher/analysis/knowledge-mastery            → 200 (0.002s)
+2026-06-10 03:03:25 | INFO    | main                 | GET    /api/teacher/analysis/error-analysis               → 200 (0.003s)
+2026-06-10 03:03:34 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.003s)
+2026-06-10 03:03:35 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-10 03:03:37 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.001s)
+2026-06-10 03:03:39 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-10 03:03:44 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.001s)
+2026-06-10 03:03:51 | INFO    | main                 | POST   /api/parse/homework                                → 500 (0.017s)
+2026-06-10 03:03:51 | WARNING | main                 |   ⚠ POST /api/parse/homework returned 500
+2026-06-10 03:09:24 | INFO    | main                 | GET    /                                                  → 200 (0.001s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.005s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.006s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.002s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-10 03:09:25 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:09:27 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.001s)
+2026-06-10 03:09:34 | INFO    | main                 | POST   /api/parse/homework                                → 500 (0.007s)
+2026-06-10 03:09:34 | WARNING | main                 |   ⚠ POST /api/parse/homework returned 500
+2026-06-10 03:10:05 | INFO    | main                 | POST   /api/homeworks/upload-file                         → 200 (0.004s)
+2026-06-10 03:10:05 | INFO    | main                 | POST   /api/homeworks                                     → 200 (0.012s)
+2026-06-10 03:10:05 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.001s)
+2026-06-10 03:10:05 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.004s)
+2026-06-10 03:10:13 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-10 03:10:14 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-10 03:10:15 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.002s)
+2026-06-10 03:10:15 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.002s)
+2026-06-10 03:10:16 | INFO    | main                 | GET    /api/teacher/knowledge                             → 200 (0.002s)
+2026-06-10 03:10:24 | INFO    | main                 | POST   /api/teacher/knowledge/42cdbe4cf71c/vectorize      → 200 (0.002s)
+2026-06-10 03:10:24 | INFO    | main                 | GET    /api/teacher/knowledge                             → 200 (0.002s)
+2026-06-10 03:11:21 | INFO    | main                 | POST   /api/teacher/knowledge                             → 200 (0.011s)
+2026-06-10 03:11:21 | INFO    | main                 | POST   /api/teacher/knowledge                             → 200 (0.008s)
+2026-06-10 03:11:29 | INFO    | main                 | DELETE /api/teacher/knowledge/42cdbe4cf71c                → 200 (0.003s)
+2026-06-10 03:11:44 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-10 03:11:45 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.001s)
+2026-06-10 03:12:02 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:12:02 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:12:02 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:12:02 | INFO    | main                 | POST   /api/login                                         → 200 (0.470s)
+2026-06-10 03:12:02 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.002s)
+2026-06-10 03:12:02 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.001s)
+2026-06-10 03:12:06 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:12:10 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.003s)
+2026-06-10 03:12:24 | INFO    | main                 | GET    /api/homeworks/hw023/download-file                 → 200 (0.003s)
+2026-06-10 03:13:28 | INFO    | main                 | POST   /api/submissions                                   → 422 (0.004s)
+2026-06-10 03:13:28 | WARNING | main                 |   ⚠ POST /api/submissions returned 422
+2026-06-10 03:13:28 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:13:37 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.001s)
+2026-06-10 03:13:38 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.001s)
+2026-06-10 03:13:39 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:13:39 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:15:36 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:15:36 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:15:36 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:15:36 | INFO    | main                 | POST   /api/login                                         → 200 (0.164s)
+2026-06-10 03:15:36 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:15:36 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.007s)
+2026-06-10 03:15:36 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc3MzZ9.ZuBhubwmqu8fKfucWHJcA_VpFvsYx46yGrhxwhV288E "HTTP/1.1 200 OK"
+2026-06-10 03:15:36 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:15:36 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc3MzZ9.ZuBhubwmqu8fKfucWHJcA_VpFvsYx46yGrhxwhV288E "HTTP/1.1 200 OK"
+2026-06-10 03:19:33 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:19:33 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:19:33 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:19:33 | INFO    | main                 | POST   /api/login                                         → 200 (0.155s)
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:19:33 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.003s)
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc5NzN9.WYfp0GsicUbGrFpdlF5JfpMa927iP1FfBTi8FdpdxzI "HTTP/1.1 200 OK"
+2026-06-10 03:19:33 | INFO    | main                 | POST   /api/homeworks/hw023/parse-questions               → 500 (0.005s)
+2026-06-10 03:19:33 | WARNING | main                 |   ⚠ POST /api/homeworks/hw023/parse-questions returned 500
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: POST http://testserver/api/homeworks/hw023/parse-questions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc5NzN9.WYfp0GsicUbGrFpdlF5JfpMa927iP1FfBTi8FdpdxzI "HTTP/1.1 500 Internal Server Error"
+2026-06-10 03:19:33 | INFO    | main                 | POST   /api/homeworks/hw_nonexistent/parse-questions      → 404 (0.001s)
+2026-06-10 03:19:33 | WARNING | main                 |   ⚠ POST /api/homeworks/hw_nonexistent/parse-questions returned 404
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: POST http://testserver/api/homeworks/hw_nonexistent/parse-questions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc5NzN9.WYfp0GsicUbGrFpdlF5JfpMa927iP1FfBTi8FdpdxzI "HTTP/1.1 404 Not Found"
+2026-06-10 03:19:33 | INFO    | main                 | POST   /api/login                                         → 200 (0.004s)
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:19:33 | INFO    | main                 | POST   /api/homeworks                                     → 200 (0.009s)
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: POST http://testserver/api/homeworks?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoidGVhY2hlcjEiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1ODAwMVx1NWUwOCIsInJvbGUiOiJ0ZWFjaGVyIiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc5NzN9.IyDAzAOrNYsbOGtClXdIGy553nAfZyKotjg_h50jCKg "HTTP/1.1 200 OK"
+2026-06-10 03:19:33 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.003s)
+2026-06-10 03:19:33 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDc5NzN9.WYfp0GsicUbGrFpdlF5JfpMa927iP1FfBTi8FdpdxzI "HTTP/1.1 200 OK"
+2026-06-10 03:20:29 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:20:29 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:20:29 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:20:29 | INFO    | main                 | POST   /api/login                                         → 200 (0.157s)
+2026-06-10 03:20:29 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:20:29 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.003s)
+2026-06-10 03:20:29 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgwMjl9.2lB0h-pGQ-dEi8mHDOmgEvzm-xS0OAFyEs5kW8JX6vE "HTTP/1.1 200 OK"
+2026-06-10 03:20:29 | INFO    | main                 | POST   /api/homeworks/hw_nonexistent/parse-questions      → 404 (0.003s)
+2026-06-10 03:20:29 | WARNING | main                 |   ⚠ POST /api/homeworks/hw_nonexistent/parse-questions returned 404
+2026-06-10 03:20:29 | INFO    | httpx                | HTTP Request: POST http://testserver/api/homeworks/hw_nonexistent/parse-questions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgwMjl9.2lB0h-pGQ-dEi8mHDOmgEvzm-xS0OAFyEs5kW8JX6vE "HTTP/1.1 404 Not Found"
+2026-06-10 03:20:29 | INFO    | main                 | POST   /api/login                                         → 200 (0.002s)
+2026-06-10 03:20:29 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:20:58 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:20:58 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:20:58 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:20:58 | INFO    | main                 | POST   /api/login                                         → 200 (0.158s)
+2026-06-10 03:20:58 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:20:58 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:20:58 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgwNTh9.DRGe2MUoJ8903yFrMz92JQqb40SWAmsEZDfaHNgd1gI "HTTP/1.1 200 OK"
+2026-06-10 03:21:12 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:21:12 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:21:12 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:21:12 | INFO    | main                 | POST   /api/login                                         → 200 (0.157s)
+2026-06-10 03:21:12 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:21:25 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 03:21:25 | INFO    | main                 | POST   /api/homeworks/hw023/parse-questions               → 200 (12.935s)
+2026-06-10 03:21:25 | INFO    | httpx                | HTTP Request: POST http://testserver/api/homeworks/hw023/parse-questions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgwNzJ9.PVN6cfvTYScsSi9lPok_2U9QkxkySr--WMtP0mdE208 "HTTP/1.1 200 OK"
+2026-06-10 03:21:40 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:21:40 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:21:40 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:21:40 | INFO    | main                 | POST   /api/login                                         → 200 (0.161s)
+2026-06-10 03:21:40 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:21:40 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:21:40 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgxMDB9.ZGTr2wsrlfF1DzDlpUYQ3CkNiEGZHkMZWc_qT5jXj6Y "HTTP/1.1 200 OK"
+2026-06-10 03:22:58 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:22:58 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:22:58 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:22:58 | INFO    | main                 | POST   /api/login                                         → 200 (0.155s)
+2026-06-10 03:22:58 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:22:58 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:22:58 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgxNzh9.2sWCJOyIM4FpG89Qx8rO9PSRsMJQX1tT9hvp523HF28 "HTTP/1.1 200 OK"
+2026-06-10 03:23:11 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:23:11 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:23:11 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:23:11 | INFO    | main                 | POST   /api/login                                         → 200 (0.172s)
+2026-06-10 03:23:11 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:23:11 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:23:11 | INFO    | httpx                | HTTP Request: GET http://testserver/api/homeworks/hw023?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgxOTF9.wZf5F18J2aZf6bvUV8I1TTOOXqS4TI4F0hFZUi76Kac "HTTP/1.1 200 OK"
+2026-06-10 03:24:51 | INFO    | main                 | GET    /                                                  → 200 (0.206s)
+2026-06-10 03:24:51 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.009s)
+2026-06-10 03:24:51 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.007s)
+2026-06-10 03:24:51 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-10 03:24:52 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.005s)
+2026-06-10 03:24:52 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-10 03:24:52 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.003s)
+2026-06-10 03:24:54 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.001s)
+2026-06-10 03:24:59 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.002s)
+2026-06-10 03:25:10 | INFO    | main                 | POST   /api/submissions                                   → 422 (0.002s)
+2026-06-10 03:25:10 | WARNING | main                 |   ⚠ POST /api/submissions returned 422
+2026-06-10 03:25:10 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.001s)
+2026-06-10 03:26:06 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:26:06 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:26:06 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:26:06 | INFO    | main                 | POST   /api/login                                         → 200 (0.155s)
+2026-06-10 03:26:06 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:26:06 | INFO    | main                 | POST   /api/submissions                                   → 200 (0.005s)
+2026-06-10 03:26:06 | INFO    | httpx                | HTTP Request: POST http://testserver/api/submissions?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDgzNjZ9.vz-8Oo2-GVcSdaLc2ulpxd3DX525PbpvUAZx7hLSKtE "HTTP/1.1 200 OK"
+2026-06-10 03:27:40 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:27:40 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:27:40 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:27:40 | INFO    | main                 | POST   /api/login                                         → 200 (0.160s)
+2026-06-10 03:27:40 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:27:40 | INFO    | main                 | POST   /api/student/submit-file-agent                     → 200 (0.011s)
+2026-06-10 03:27:40 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/submit-file-agent?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDg0NjB9.IjJBD8qT5neSOJISYT5cHYuiF5soWsMqvti6_bFRvQg "HTTP/1.1 200 OK"
+2026-06-10 03:27:58 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:27:58 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:27:58 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:27:58 | INFO    | main                 | POST   /api/login                                         → 200 (0.155s)
+2026-06-10 03:27:58 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:27:58 | INFO    | main                 | POST   /api/student/submit-file-agent                     → 200 (0.399s)
+2026-06-10 03:27:58 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/submit-file-agent?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDg0Nzh9.B7J_Tod4L_z48s4mTgZkNeyCPvKz8v9DUA5ykwJe3Qc "HTTP/1.1 200 OK"
+2026-06-10 03:27:58 | INFO    | main                 | POST   /api/student/submit-file-agent                     → 403 (0.002s)
+2026-06-10 03:27:58 | WARNING | main                 |   ⚠ POST /api/student/submit-file-agent returned 403
+2026-06-10 03:27:58 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/submit-file-agent "HTTP/1.1 403 Forbidden"
+2026-06-10 03:28:20 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:28:20 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:28:20 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:28:20 | INFO    | main                 | POST   /api/login                                         → 200 (0.147s)
+2026-06-10 03:28:20 | INFO    | httpx                | HTTP Request: POST http://testserver/api/login "HTTP/1.1 200 OK"
+2026-06-10 03:28:20 | INFO    | main                 | POST   /api/student/submit-file-agent                     → 200 (0.017s)
+2026-06-10 03:28:20 | INFO    | httpx                | HTTP Request: POST http://testserver/api/student/submit-file-agent?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDEiLCJ1c2VybmFtZSI6Ilx1NTg1NFx1NTg1NFx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODExNDg1MDB9.dPvn7NeVM0_hL7yOvtCuowuRnn9LkLSfiI8mLhJ4_no "HTTP/1.1 200 OK"
+2026-06-10 03:39:11 | INFO    | main                 | GET    /                                                  → 200 (0.002s)
+2026-06-10 03:39:11 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.002s)
+2026-06-10 03:39:11 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.003s)
+2026-06-10 03:39:11 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-10 03:39:11 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.001s)
+2026-06-10 03:39:11 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-10 03:39:12 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:39:12 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.001s)
+2026-06-10 03:39:13 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.002s)
+2026-06-10 03:39:14 | INFO    | main                 | GET    /api/homeworks/hw023                               → 200 (0.000s)
+2026-06-10 03:39:38 | INFO    | mysql.connector      | package: mysql.connector.plugins
+2026-06-10 03:39:38 | INFO    | mysql.connector      | plugin_name: caching_sha2_password
+2026-06-10 03:39:38 | INFO    | mysql.connector      | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-10 03:39:38 | INFO    | main                 | POST   /api/login                                         → 200 (0.333s)
+2026-06-10 03:39:38 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.004s)
+2026-06-10 03:39:38 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.001s)
+2026-06-10 03:39:39 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.002s)
+2026-06-10 03:39:41 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.003s)
+2026-06-10 03:39:51 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.003s)
+2026-06-10 03:39:57 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.003s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /                                                  → 200 (0.182s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /api/teacher/dashboard                             → 200 (0.012s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.006s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.005s)
+2026-06-10 04:27:59 | INFO    | main                 | GET    /favicon.ico                                       → 404 (0.003s)
+2026-06-10 04:27:59 | WARNING | main                 |   ⚠ GET /favicon.ico returned 404
+2026-06-10 04:27:59 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.002s)
+2026-06-10 04:28:00 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.003s)
+2026-06-10 04:28:01 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.002s)
+2026-06-10 04:28:01 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.004s)
+2026-06-10 04:28:02 | INFO    | main                 | GET    /api/teacher/assignments                           → 200 (0.001s)
+2026-06-10 04:28:05 | INFO    | main                 | GET    /api/teacher/submissions                           → 200 (0.002s)
+2026-06-10 04:28:08 | INFO    | main                 | GET    /api/teacher/knowledge                             → 200 (0.003s)

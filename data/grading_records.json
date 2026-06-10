@@ -1,0 +1,138 @@
+[
+  {
+    "task_id": "17",
+    "subject": "综合课程",
+    "title": "人工智能是神经网络的基础",
+    "score": 0,
+    "max_score": 100,
+    "date": "2026-05-08"
+  },
+  {
+    "task_id": "16",
+    "subject": "科学",
+    "title": "神经网络是人工智能的基础",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-08"
+  },
+  {
+    "task_id": "15",
+    "subject": "综合课程",
+    "title": "神经网络是人工智能的基础",
+    "score": 0,
+    "max_score": 100,
+    "date": "2026-05-08"
+  },
+  {
+    "task_id": "14",
+    "subject": "综合课程",
+    "title": "2+2=4",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-08"
+  },
+  {
+    "task_id": "13",
+    "subject": "综合课程",
+    "title": "20+20=40",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "12",
+    "subject": "综合课程",
+    "title": "30+30=60",
+    "score": 10,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "11",
+    "subject": "综合课程",
+    "title": "日照香炉生紫烟，遥看瀑布挂前川",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "10",
+    "subject": "综合课程",
+    "title": "日照香炉生紫烟，遥看瀑布挂前川",
+    "score": 0,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "9",
+    "subject": "综合课程",
+    "title": "30+30 = 60",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "8",
+    "subject": "综合课程",
+    "title": "30+30=60",
+    "score": 1,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "7",
+    "subject": "综合课程",
+    "title": "2+3=5",
+    "score": 100,
+    "max_score": 100,
+    "date": "2026-05-06"
+  },
+  {
+    "task_id": "6",
+    "subject": "综合课程",
+    "title": "2+2=4",
+    "score": 1,
+    "max_score": 100,
+    "date": "2026-05-05"
+  },
+  {
+    "task_id": "1",
+    "subject": "物理",
+    "title": "电磁感应实验报告",
+    "score": 92,
+    "max_score": 100,
+    "date": "2026-05-04"
+  },
+  {
+    "task_id": "2",
+    "subject": "英语",
+    "title": "定语从句专项练习",
+    "score": 78,
+    "max_score": 100,
+    "date": "2026-05-03"
+  },
+  {
+    "task_id": "3",
+    "subject": "数学",
+    "title": "二次函数单元测试",
+    "score": 85,
+    "max_score": 100,
+    "date": "2026-05-02"
+  },
+  {
+    "task_id": "4",
+    "subject": "语文",
+    "title": "古诗词默写",
+    "score": 95,
+    "max_score": 100,
+    "date": "2026-05-01"
+  },
+  {
+    "task_id": "5",
+    "subject": "化学",
+    "title": "元素周期表测试",
+    "score": 88,
+    "max_score": 100,
+    "date": "2026-04-30"
+  }
+]

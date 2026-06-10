@@ -1,0 +1,242 @@
+INFO:     Will watch for changes in these directories: ['/Users/vicky/Desktop/agent1']
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:03 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:04 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:04 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:04 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:04 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:06 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:07 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:07 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:09 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:10 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:12 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:12 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:13 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:14 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:14 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:14 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:16 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:16 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:16 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:17 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:18 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+ERROR:    [Errno 48] Address already in use
+[LLMClient] Provider: qwen, Base URL: https://dashscope.aliyuncs.com/compatible-mode/v1, Default Model: qwen3.7-max
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+ rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:27 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:28 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:29 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:30 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:31 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:32 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:33 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:34 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:35 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:35 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:35 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:35 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+2026-06-06 20:21:35 | INFO    | httpx                | HTTP Request: POST https://api.siliconflow.cn/v1/embeddings "HTTP/1.1 200 OK"
+INFO:     Started server process [3801]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+2026-06-06 20:21:59 | INFO    | main                 | GET    /                                                  → 200 (0.004s)
+[LLMClient] Provider: qwen, Base URL: https://dashscope.aliyuncs.com/compatible-mode/v1, Default Model: qwen3.7-max
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+Error loading /Users/vicky/Desktop/agent1/science_datebase/documents.json: Expecting value: line 1 column 1 (char 0)
+FAISS index built with 11 documents (out of 11)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+Error loading /Users/vicky/Desktop/agent1/science_datebase/documents.json: Extra data: line 1 column 1979627 (char 1979626)
+FAISS index built with 11 documents (out of 11)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+Error loading index: 'bytes' object has no attribute 'shape', rebuilding...
+Building FAISS index...
+FAISS index built with 12 documents (out of 12)
+INFO:     127.0.0.1:54628 - "GET / HTTP/1.1" 200 OK
+2026-06-06 20:22:06 | INFO    | main                 | POST   /api/login                                         → 200 (0.007s)
+MySQL连接失败: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (61)
+INFO:     127.0.0.1:54640 - "POST /api/login HTTP/1.1" 200 OK
+2026-06-06 20:22:08 | INFO    | main                 | GET    /                                                  → 200 (0.000s)
+INFO:     127.0.0.1:54647 - "GET / HTTP/1.1" 200 OK
+2026-06-06 20:22:08 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+INFO:     127.0.0.1:54647 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:08 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.000s)
+INFO:     127.0.0.1:54647 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:08 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.000s)
+INFO:     127.0.0.1:54647 - "GET /api/homeworks HTTP/1.1" 200 OK
+2026-06-06 20:22:08 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.000s)
+INFO:     127.0.0.1:54647 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:25 | INFO    | main                 | GET    /                                                  → 200 (0.001s)
+INFO:     127.0.0.1:54661 - "GET / HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/student/dashboard                             → 200 (0.001s)
+INFO:     127.0.0.1:54661 - "GET /api/student/dashboard HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.001s)
+INFO:     127.0.0.1:54663 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.000s)
+INFO:     127.0.0.1:54663 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/homeworks                                     → 200 (0.000s)
+INFO:     127.0.0.1:54663 - "GET /api/homeworks HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/studentlist                                   → 200 (0.000s)
+INFO:     127.0.0.1:54663 - "GET /api/studentlist HTTP/1.1" 200 OK
+2026-06-06 20:22:26 | INFO    | main                 | GET    /api/student/assignments                           → 200 (0.003s)
+INFO:     127.0.0.1:54663 - "GET /api/student/assignments?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoic3R1ZGVudDYiLCJ1c2VybmFtZSI6Ilx1NWYyMFx1NGUwOVx1NTQwY1x1NWI2NiIsInJvbGUiOiJzdHVkZW50IiwiY2xhc3NfbmFtZSI6Ilx1N2JhMVx1NzQwNlx1NzlkMVx1NWI2NjIzMDFcdTczZWQiLCJleHAiOjE3ODA4NjM2MjZ9.nQbPRVj0eSeOVqwYqeVKDUpukCjC4rS20qaCF6xCr8Y HTTP/1.1" 200 OK
+2026-06-06 20:22:33 | INFO    | main                 | GET    /api/student/submissions                           → 200 (0.001s)
+INFO:     127.0.0.1:54673 - "GET /api/student/submissions HTTP/1.1" 200 OK
+2026-06-06 20:22:34 | INFO    | main                 | GET    /api/student/wrong-questions                       → 200 (0.001s)
+INFO:     127.0.0.1:54673 - "GET /api/student/wrong-questions HTTP/1.1" 200 OK
+2026-06-06 20:22:34 | INFO    | main                 | GET    /api/student/wrong-questions/stats                 → 200 (0.001s)
+INFO:     127.0.0.1:54673 - "GET /api/student/wrong-questions/stats HTTP/1.1" 200 OK
+2026-06-06 20:23:03 | INFO    | httpx                | HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-06 20:23:03 | INFO    | main                 | POST   /api/student/retry-similar                         → 200 (26.377s)
+INFO:     127.0.0.1:54673 - "POST /api/student/retry-similar HTTP/1.1" 200 OK

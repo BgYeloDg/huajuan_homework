@@ -1,0 +1,47 @@
+[
+  {
+    "standard_id": "std001",
+    "homework_id": "hw002",
+    "file_path": "standards/物理电磁感应标准答案.pdf",
+    "file_type": "pdf",
+    "upload_time": "2026-05-12",
+    "scoring_rules": {
+      "q1": {
+        "full_score": 25,
+        "key_points": [
+          "法拉第定律",
+          "磁通量变化率",
+          "比例关系"
+        ]
+      },
+      "q2": {
+        "full_score": 25,
+        "formula": "ε = N * ΔΦ/Δt"
+      },
+      "q3": {
+        "full_score": 25,
+        "evaluation_criteria": [
+          "实验步骤描述清晰",
+          "原理正确",
+          "结论合理"
+        ]
+      },
+      "q4": {
+        "full_score": 12.5,
+        "correct_option": "B"
+      },
+      "q5": {
+        "full_score": 12.5,
+        "correct_option": "C"
+      }
+    }
+  },
+  {
+    "standard_id": "std002",
+    "homework_id": "hw004",
+    "file_path": "data/standards/answer.txt",
+    "file_type": "TXT",
+    "upload_time": "2026-06-03",
+    "scoring_rules": {}
+  }
+]
